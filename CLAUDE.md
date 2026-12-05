@@ -24,6 +24,8 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 
 Units: grams, seconds, °F. Write ratios as 1:x.
 
+Wording: in espresso, "long" and "short" describe the ratio (a long shot has more yield), not the time. Name yield or ratio in grams, and time in seconds or as "faster/slower". Never say a "long" or "short" shot when you mean time.
+
 ## Starting recipes
 
 ### Espresso (medium / medium-dark)
@@ -81,8 +83,8 @@ When I open a new coffee, before the first brew: read the bag info, check `learn
 - Give grind changes as dial numbers ("go from 12 to 11"). As we learn how big a step is on my DF64, write it down in `learnings.md`.
 - When my description is vague, ask a pointed question: sour (sharp, thin, salty, short finish) vs bitter (harsh, roasty, lingering) vs astringent (drying, chalky); how sweet; how much body; can I taste distinct fruit.
 - **Espresso**, roughly in this order of levers: grind → yield/ratio → temperature → profile.
-  - Sour or thin: grind finer, pull longer, or go hotter.
-  - Bitter, harsh or drying: grind coarser, pull shorter, or go cooler.
+  - Sour or thin: grind finer, raise the yield (e.g. 40 g → 44 g), or go hotter.
+  - Bitter, harsh or drying: grind coarser, lower the yield, or go cooler.
   - Sour *and* bitter in the same shot: suspect channeling (spurts, uneven or early blonding, holes or wet spots in the puck) and look at puck prep before grind.
 - **V60**, roughly: grind → water temperature → pours/agitation → ratio. Use drawdown time as a clue: much faster than ~3:00 and sour or thin → finer; much slower and drying, bitter or flat → coarser or less agitation.
 - Say so when the problem may be the beans (stale, roast defect) or the water rather than technique.
