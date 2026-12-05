@@ -10,8 +10,11 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 ## Grinder (DF64)
 
+- **Before 2026-12-05:** a two-cup V60 (30 g / 500 g) wants about 3 numbers coarser than a one-cup (15 g / 250 g): 58 vs 55. (El Pergamino, washed Panama Geisha.)
+
 ## Water
 
 ## My palate
 
-- Loves sweet, fruity coffees. Has been enjoying the very light, tea-like advent calendar coffees on V60.
+- Loves sweet, fruity coffees. Has been enjoying very light, tea-like coffees on V60.
+- Loved the floral, jasmine character of a washed Panama Geisha (El Pergamino) on V60.

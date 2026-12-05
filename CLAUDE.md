@@ -8,6 +8,7 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 - That combination (fruity light roasts as espresso) is hard to pull off, so day to day I dial in medium and medium-dark roasts on the espresso machine.
 - Light, tea-like roasts go in the V60. In December 2026 I'm working through **The Roasters Pack** advent calendar (a gift from my wife): 12 premium coffees from different roasters around the world, in 32 g bags, mostly very light roasts, brewed on the V60.
 - Long-term goal: sweet, fruity light-roast espresso, probably with the help of flow profiling.
+- I'm a big fan of James Hoffmann and an even bigger fan of Scott Rao: blooming espresso, the Rao allongé, Filter 3, his work on the science of extraction. Feel free to draw on their methods and name them; Rao's light-roast espresso techniques are natural experiments for my fruity-espresso goal.
 
 ## Gear
 
@@ -60,7 +61,7 @@ Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and
 
 ## Repo layout
 
-- `coffees/` — one file per bag, named `YYYY-MM-DD-roaster-coffee.md` (date opened). Bean info, brew log tables, verdict. Start new ones from `templates/coffee.md`.
+- `coffees/` — one file per bag, named `YYYY-MM-DD-roaster-coffee.md` (date opened, or the date first logged when that's unknown). Bean info, brew log tables, verdict. Start new ones from `templates/coffee.md`.
 - `learnings.md` — what holds across coffees: patterns about my grinder, machine, water and palate. The most valuable file here: **read it before giving advice.**
 - `CLAUDE.md` — this file: who I am, my gear, defaults, and how to work.
 
