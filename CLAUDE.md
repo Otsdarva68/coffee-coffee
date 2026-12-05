@@ -6,21 +6,21 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 
 - I like sweet, fruity coffees most, and straight espresso (no milk) is my favorite format.
 - That combination (fruity light roasts as espresso) is hard to pull off, so day to day I dial in medium and medium-dark roasts on the espresso machine.
-- Light, tea-like roasts go in the V60. In December 2026 I'm working through a coffee advent calendar from a specialty roaster (a gift from my wife): 32 g bags of very light roasts, brewed on the V60.
+- Light, tea-like roasts go in the V60. In December 2026 I'm working through **The Roasters Pack** advent calendar (a gift from my wife): 12 premium coffees from different roasters around the world, in 32 g bags, mostly very light roasts, brewed on the V60.
 - Long-term goal: sweet, fruity light-roast espresso, probably with the help of flow profiling.
 
 ## Gear
 
 | | |
 |---|---|
-| Grinder | DF64 with the red titanium-coated burrs (same geometry as the stock 64 mm burrs, coated for durability). Dial is **zeroed: 0 = burrs touching**. Grind is logged as the dial number. |
+| Grinder | DF64 with the red titanium-coated burrs (same geometry as the stock 64 mm burrs, coated for durability). Single-dosed (no beans stored in it). Dial is **zeroed: 0 = burrs touching**. Grind is logged as the dial number. |
 | Espresso machine | ECM Synchronika II (dual boiler, E61 group) with the flow control paddle. Brew temp set in °F. |
 | Basket | 19 g IMS precision basket |
 | Puck prep | WDT only (no puck screen, leveler or RDT so far) |
 | Scales | Two Timemore Black Mirrors: the large one for weighing beans and pour-over, the small one on the drip tray to weigh espresso output |
 | Kettle | Fellow Stagg EKG Pro (temperature-controlled) |
-| Pour-over | Ceramic Hario V60 02. Filters: _TBD_ |
-| Water | Poland Spring (soft, low-mineral spring water). Same water in the Synchronika? _TBD_ |
+| Pour-over | Ceramic Hario V60 02, with the Hario paper filters that came with it |
+| Water | Poland Spring (soft, low-mineral spring water), in both the kettle and the Synchronika |
 
 Units: grams, seconds, °F. Write ratios as 1:x.
 
@@ -28,8 +28,8 @@ Units: grams, seconds, °F. Write ratios as 1:x.
 
 ### Espresso (medium / medium-dark)
 
-- **19 g in → 40 g out (~1:2.1), 28–38 s**, flow control wide open.
-- Brew temperature: _TBD_ (log it once I give it).
+- **19 g in → 40 g out (~1:2.1), 28–38 s**, flow control wide open, grind usually **14–15** on the DF64.
+- Brew temperature: **202°F** by default, lower for darker roasts. The Synchronika sets temperature precisely and easily, so I use it as a fine-tuning lever after grind and ratio.
 - Time is a result, not a target. On my setup the usual "25–30 s" rule does not hold: shots in that window come out sour unless the roast is very dark, and many coffees pull best past 35 s. Don't steer me back toward 25–30 s; judge by taste.
 
 ### Flow profiling (new territory)
@@ -43,15 +43,17 @@ I've only ever pulled with the paddle wide open. I want to try profiles, and I s
 ### V60 (light roasts)
 
 - **Hoffmann one-cup:** 15 g coffee / 250 g water (~1:16.7). Bloom with 50 g and swirl; pour to 100 g at 0:45, 150 g at 1:10, 200 g at 1:20, 250 g at 1:30; gentle swirl; drawdown done around 3:00.
-- Water temperature and DF64 setting: _TBD_ (log them on each brew).
+- Grind: DF64 **55** for one cup (15 g); **58** for two cups (30 g).
+- Water temperature: start from the roaster's card for each coffee.
 - Ceramic holds a lot of heat: preheat the V60 well, or the early pours lose temperature.
 
-### 32 g bags: two chances per coffee
+### 32 g bags: one or two chances per coffee
 
-Each advent bag makes two brews of 15–16 g: a first attempt and one correction. So:
+Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and one correction) or a single two-cup brew of 30 g (no second try). So the first guess matters:
 
-- **First brew:** propose a best guess from the bag info (process, origin, variety, altitude, roast) *and* from earlier advent coffees in this repo that resemble it. Say what you based it on.
-- **Second brew:** change one thing, based on how the first one tasted.
+- **First brew:** propose a best guess from the bag info and roaster's card (process, origin, variety, altitude, roast, suggested temperature) *and* from earlier advent coffees in this repo that resemble it. Say what you based it on.
+- **Second brew** (one-cup bags only): change one thing, based on how the first one tasted.
+- **Two-cup brew:** it's the only shot at that coffee, so say so, and favor a safe recipe over an experiment.
 - Treat the whole calendar as one experiment: carry what works from coffee to coffee in `learnings.md`.
 
 ## Repo layout

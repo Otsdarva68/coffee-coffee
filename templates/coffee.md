@@ -13,7 +13,8 @@
 | Bag tasting notes | |
 | Bag size | |
 | Opened | YYYY-MM-DD |
-| Source | e.g. advent calendar day 5, or bought |
+| Source | e.g. The Roasters Pack #5, or bought |
+| Roaster's suggested recipe | e.g. temperature, ratio from the card |
 
 <!-- Delete whichever brew section this coffee doesn't use. -->
 
