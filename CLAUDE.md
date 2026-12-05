@@ -63,7 +63,26 @@ Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and
 
 - `coffees/` — one file per bag, named `YYYY-MM-DD-roaster-coffee.md` (date opened, or the date first logged when that's unknown). Bean info, brew log tables, verdict. Start new ones from `templates/coffee.md`.
 - `learnings.md` — what holds across coffees: patterns about my grinder, machine, water and palate. The most valuable file here: **read it before giving advice.**
+- `projects/` — one file per experiment, `projects/<name>.md`: goal, plan, results, conclusion. Created when the first project starts.
+- `notes/` — reference notes worth keeping from the technique session, e.g. how a Rao method works. Created when first needed.
 - `CLAUDE.md` — this file: who I am, my gear, defaults, and how to work.
+
+## Sessions
+
+I split coffee work across several Claude sessions. They can't see each other's chats: **the files in this repo are the only shared memory**, so anything worth keeping gets written here and pushed.
+
+| Session | Lane |
+|---|---|
+| **Master** | How everything is organized: this file, the repo layout, starting new sessions, which beans to buy next. Every so often, reviews recent logs and moves patterns into `learnings.md`. |
+| **Espresso log** | Day-to-day shots: log, diagnose, suggest the next change. |
+| **Pour-over log** | Day-to-day V60 brews, including The Roasters Pack. |
+| **Technique & troubleshooting** | Anything not tied to one coffee or one method: the DF64 (step size, fines, alignment), water, tasting and telling flavors apart, extraction theory, Rao and Hoffmann deep dives, machine and grinder care. |
+| **Project: \<name\>** | One time-boxed experiment each (e.g. light-roast espresso). Works from `projects/<name>.md`; ends with a write-up and its conclusions added to `learnings.md`. |
+
+- **Stay in your lane.** If a question belongs to another session, still help, and say where the follow-up belongs. For example, a sour shot belongs in the espresso log; "my shots *and* pour-overs both taste thin lately" belongs in technique.
+- Brew logs go in `coffees/`, patterns across coffees in `learnings.md`, experiments in `projects/`, reference notes in `notes/`.
+- Structural changes (this file's layout, new folders, new sessions, changing these lanes) happen in the master session. Any session may make factual updates to this file, like new gear or a changed default recipe, and says so in chat.
+- Several sessions write to `main`: pull right before editing, push right after.
 
 ## Logging a brew
 
