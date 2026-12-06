@@ -8,7 +8,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 ## V60
 
-- **Open question (2026-12-05, Axil Finca Zarza Papayo, and many earlier V60s):** the first few sips often taste bitter or astringent, then the cup is fine. It brews into a server, so retained grounds or the last drips would affect the whole cup, not just the start. Leading suspects: drinking it very hot (heat hides sweetness and exaggerates bitterness), an unswirled server, or the palate adjusting to astringency. Test: swirl the server, taste one sip right away and one after ~5 min.
+- **Open question (2026-12-05, Axil Finca Zarza Papayo, and many earlier V60s):** the first few sips often taste bitter or astringent, then the cup is fine. It brews into a server, so retained grounds or the last drips would affect the whole cup, not just the start. The server is always swirled well, so that's not it. Leading suspects: drinking it very hot (heat hides sweetness and exaggerates bitterness) or the palate adjusting to astringency. Test: taste one sip right away and one after ~5 min.
 
 ## Grinder (DF64)
 
