@@ -9,7 +9,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 ## V60
 
-- **Open question (2026-12-05/06, Axil Finca Zarza Papayo, and many earlier V60s):** the first sips often taste bitter or astringent. It brews into a well-swirled server, so retained grounds, the last drips or stratification would affect the whole cup, not just the start. Heat test (Papayo #2, 2026-12-06): the astringency was still there after ~5 min of cooling, so heat alone doesn't explain it. Next suspect: over-extraction of fines (Papayo #1 drew down 3:00 vs the roaster's 2:30). Next test: when a cup is astringent, go 2 numbers coarser on the second brew.
+- **Open question (2026-12-05/06, Axil Finca Zarza Papayo, and many earlier V60s):** the first sips often taste bitter or astringent. It brews into a well-swirled server, so retained grounds, the last drips or stratification would affect the whole cup, not just the start. Heat test (Papayo #2, 2026-12-06): the astringency was still there after ~5 min of cooling, so heat alone doesn't explain it. Remaining suspects: (a) leftover espresso grounds in the DF64: espresso is ground before nearly every V60, including Papayo #2; (b) over-extraction of fines (Papayo #1 drew down 3:00, #2 2:45, vs the roaster's 2:30). Test (a) first: from 2026-12-06, clear the grinder before every V60 grind (several bellows pumps, a few seconds' empty run). If the astringency stays, test (b): go 2 numbers coarser on the second brew.
 
 ## Grinder (DF64)
 
