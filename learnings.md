@@ -12,6 +12,8 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 - **Before 2026-12-05:** a two-cup V60 (30 g / 500 g) wants about 3 numbers coarser than a one-cup (15 g / 250 g): 58 vs 55. (El Pergamino, washed Panama Geisha.)
 
+- **2026-12-06 (tentative, one data point):** on espresso at 19 g in, going 2 numbers finer (15 → 13) slowed a ~40 g shot from 20 s to 30 s, so roughly **5 s per number** in this range. (Irving Farm 71 House, medium.) Confirm with more coffees.
+
 ## Water
 
 ## My palate
