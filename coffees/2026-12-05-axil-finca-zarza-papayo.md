@@ -24,3 +24,5 @@
 
 ## Verdict
 
+Brew #1 was a 5/5, among the best cups so far. Too expensive to buy a full bag (a little under $1/g).
+
