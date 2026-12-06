@@ -18,12 +18,17 @@
 
 ## Espresso
 
-Shots 1–2: temperature and profile not stated; assumed the defaults (202°F, paddle wide open).
+Shots 1–4: temperature and profile not stated; assumed the defaults (202°F, paddle wide open).
+
+Shot 3: the reservoir ran dry at the very end, so it stopped at 38 g (would have been ~40 g), and the display showed only "water empty", not the shot time.
+Shot 4: a test from the technique session (whole puck prep with the portafilter handle turned 180°). The channel moved to 9 o'clock and got worse; details in `learnings.md` (Espresso).
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------:|-------------|
 | 1 | 2026-12-06 | 15 | 19 | 40 | 20 | 202 | Wide open | Undrinkably sour (sink shot) | 1 | Finer |
 | 2 | 2026-12-06 | 13 | 19 | 39 | 30 | 202 | Wide open | Still a little sour/acidic, but some sweetness and a nice green-apple note; medium-light body. Not a bad shot | 3 | Grind 13 → 12, keep ~40 g out |
+| 3 | 2026-12-06 | 12 | 19 | 38 | 30–38 (not shown) | 202 | Wide open | Great: full, rich body, sweetness right in the center. No distinct tasting notes, but yummy. Faint hint of the one-sided channel (see learnings.md) | ? | Stay at 12; next fix is puck prep (technique session) |
+| 4 | 2026-12-06 | 12 | 19 | 38 | 38 | 202 | Wide open | *Diagnostic:* puck prep done with the handle turned 180°. Taste: ? | ? | Same as #3 |
 
 ## Verdict
 
