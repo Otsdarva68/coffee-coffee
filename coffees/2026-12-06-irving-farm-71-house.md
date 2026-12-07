@@ -18,7 +18,7 @@
 
 ## Espresso
 
-Shots 1–5: temperature and profile not stated; assumed the defaults (202°F, paddle wide open).
+Shots 1–6: temperature and profile not stated; assumed the defaults (202°F, paddle wide open).
 
 Shot 3: the reservoir ran dry at the very end, so it stopped at 38 g (would have been ~40 g), and the display showed only "water empty", not the shot time.
 Shot 5: "same settings" as #4, so the 38 g yield is assumed from it. Same settings as the 4/5 shot #3, but it ran slower and tasted more bitter.
@@ -31,6 +31,7 @@ Shot 4: a test from the technique session (whole puck prep with the portafilter 
 | 3 | 2026-12-06 | 12 | 19 | 38 | 30–38 (not shown) | 202 | Wide open | Great: full, rich body, sweetness right in the center. No distinct tasting notes, but yummy. Faint hint of the one-sided channel (see learnings.md) | 4 | Stay at 12; next fix is puck prep (technique session) |
 | 4 | 2026-12-06 | 12 | 19 | 38 | 38 | 202 | Wide open | *Diagnostic:* puck prep done with the handle turned 180°. Not tasted (went into a cortado) | – | Same as #3 |
 | 5 | 2026-12-07 | 12 | 19 | 38 | 41 | 202 | Wide open | Heavier body than #3, with nothing changed on purpose. More drying/chalky than harsh, not lingering; sweetness still there but muddled. Reads as channeling, not over-extraction | 3 | Repeat at 12 and watch the flow on the bottomless. Fix the channel (technique session) before touching grind |
+| 6 | 2026-12-07 | 13 | 19 | 39 | 31 | 202 | Wide open | Not judged: palate dulled by dexamethasone elixir ("seemed fine"). Flow more even than before: more on one side, but not a strong majority | – | Repeat at 13 with a clear palate and judge by taste |
 
 ## Verdict
 
