@@ -25,5 +25,7 @@ Pours (n):
   1. 0:00: +__ g, style (bloom / circular / center / static / pulse)
   2. ...
 Finish by:
+Total drawdown:
+Water: (type, minerals, ppm)
 Other notes:
 ```
