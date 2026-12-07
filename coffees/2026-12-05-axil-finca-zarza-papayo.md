@@ -13,7 +13,7 @@
 | Bag tasting notes | Maraschino cherry, violet, green toffee apple, dark chocolate |
 | Bag size | 32 g (2 × 16 g one-cup brews) |
 | Opened | 2026-12-05 |
-| Source | The Roasters Pack (advent calendar), day 1 |
+| Source | The Roasters Pack (advent calendar), bag 1 (days 1–2) |
 | Roaster's suggested recipe | Hario V60 01, 16 g / 250 g (~1:15.6), medium-coarse to coarse, 93°C (~199°F). 50 g circular pour every 30 s to 250 g, finish at 2:30. |
 
 ## V60
