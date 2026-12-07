@@ -30,7 +30,7 @@ Shot 4: a test from the technique session (whole puck prep with the portafilter 
 | 2 | 2026-12-06 | 13 | 19 | 39 | 30 | 202 | Wide open | Still a little sour/acidic, but some sweetness and a nice green-apple note; medium-light body. Not a bad shot | 3 | Grind 13 → 12, keep ~40 g out |
 | 3 | 2026-12-06 | 12 | 19 | 38 | 30–38 (not shown) | 202 | Wide open | Great: full, rich body, sweetness right in the center. No distinct tasting notes, but yummy. Faint hint of the one-sided channel (see learnings.md) | 4 | Stay at 12; next fix is puck prep (technique session) |
 | 4 | 2026-12-06 | 12 | 19 | 38 | 38 | 202 | Wide open | *Diagnostic:* puck prep done with the handle turned 180°. Not tasted (went into a cortado) | – | Same as #3 |
-| 5 | 2026-12-07 | 12 | 19 | 38 | 41 | 202 | Wide open | Heavier body and more bitter than #3, with nothing changed on purpose | ? | Repeat at 12 and watch the flow on the bottomless; if bitter again, go to 12.5 |
+| 5 | 2026-12-07 | 12 | 19 | 38 | 41 | 202 | Wide open | Heavier body than #3, with nothing changed on purpose. More drying/chalky than harsh, not lingering; sweetness still there but muddled. Reads as channeling, not over-extraction | 3 | Repeat at 12 and watch the flow on the bottomless. Fix the channel (technique session) before touching grind |
 
 ## Verdict
 
