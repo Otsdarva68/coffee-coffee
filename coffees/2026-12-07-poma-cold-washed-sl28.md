@@ -22,6 +22,7 @@ Planned brew #1: 16 g / 245 g (roaster's 1:15.4 scaled to 16 g), grind 60, 198°
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-08 | 60 | 16 | 245 | 198 | Grinder cleared first (bellows + empty run). Circular pours to 60/120/185/245 g at 0:00/0:40/1:20/1:40 | 3:15 (slow drips to 3:45) | Not particularly tasty: everything muted. No astringent edge. | | Hotter: 198 → 205°F (pending: was it thin/watery or flat/heavy?) |
 
 ## Verdict
 
