@@ -1,0 +1,28 @@
+# Anodyne — Nerve Tonic Espresso
+
+| | |
+|---|---|
+| Roaster | Anodyne (Milwaukee, Wisconsin) |
+| Origin / region | Blend: South America, Southeast Asia |
+| Producer / farm | |
+| Variety | |
+| Process | |
+| Altitude | |
+| Roast level | Medium |
+| Roast date | |
+| Bag tasting notes | Green apple, caramel, pecan |
+| Bag size | |
+| Opened | 2026-12-08 (date first logged) |
+| Source | Bought |
+| Roaster's suggested recipe | |
+
+## Espresso
+
+**Starting recipe (proposed 2026-12-08):** 19 g → 40 g, grind 13, 202°F, paddle wide open. Based on the house default for medium roasts and on Irving Farm 71 House (also medium, also green apple), which was best between grind 12 and 13. Puck prep is still being fixed (see learnings.md), so watch the flow on the bottomless portafilter.
+
+| # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
+|---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+
+## Verdict
+
+In progress.
