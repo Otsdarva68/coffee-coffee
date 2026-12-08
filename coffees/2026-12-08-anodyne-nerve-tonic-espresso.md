@@ -9,7 +9,7 @@
 | Process | |
 | Altitude | |
 | Roast level | Medium |
-| Roast date | |
+| Roast date | 2026-11-30 |
 | Bag tasting notes | Green apple, caramel, pecan |
 | Bag size | |
 | Opened | 2026-12-08 (date first logged) |
