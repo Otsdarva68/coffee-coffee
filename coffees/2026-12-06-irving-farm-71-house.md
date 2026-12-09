@@ -34,7 +34,10 @@ Shot 4: a test from the technique session (whole puck prep with the portafilter 
 | 6 | 2026-12-07 | 13 | 19 | 39 | 31 | 202 | Wide open | Not judged: palate dulled by dexamethasone elixir ("seemed fine"). Flow more even than before: more on one side, but not a strong majority | – | Repeat at 13 with a clear palate and judge by taste |
 | 7 | 2026-12-07 | 13 | 19 | 39 | 40 | 202 | Wide open | *Technique test:* portafilter turned 180° (see learnings.md). Flow looked fairly even, but slow. Sweet, on the bitter side | 3 | Repeat at 13 with routine prep and taste it |
 | 8 | 2026-12-07 | 13 | 19 | 39 | 34 | 202 | Wide open | *Technique test:* routine prep but WDT skipped. Not tasted by me; my wife said it was good | – | Repeat at 13 with routine prep and taste it |
+| 9 | 2026-12-09 | 13 | 19 | 39 | 37 | 202 | Wide open | Round sweetness, a bit of roastiness; thin in texture (not flavour). Prep: ground straight into the portafilter (assumed, now the standard prep). Last of the bag | 4 | Would have been: yield 39 → ~36 g |
 
 ## Verdict
 
-In progress.
+Bag finished 2026-12-09. Best shots: #3 (grind 12, 19 g → 38 g, 4/5: full body, sweetness in the center) and #9 (grind 13, 19 g → 39 g, 37 s, 4/5: round sweetness, a bit of roast, thin texture). Most shots in between were muddled by one-sided channeling from the dosing-cup flip, so treat the grind as 12–13 rather than a sharp answer.
+
+If I buy it again: start at grind 13, 19 g → 36–37 g, 202°F, paddle wide open, ground straight into the portafilter. The lower yield is for the roastiness and thin texture in #9. Never got distinct tasting notes (bag said milk chocolate, caramel, clementine); green apple showed up once (#2). A good everyday sweet espresso, not a fruity-espresso candidate.
