@@ -17,7 +17,7 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 | Grinder | DF64 with the red titanium-coated burrs (same geometry as the stock 64 mm burrs, coated for durability). Single-dosed (no beans stored in it). Dial is **zeroed: 0 = burrs touching**. Grind is logged as the dial number. |
 | Espresso machine | ECM Synchronika II (dual boiler, E61 group) with the flow control paddle. Brew temp set in °F. |
 | Basket | 19 g IMS precision basket |
-| Puck prep | Grind into a dosing cup, flip onto the portafilter, shake; WDT with a dosing ring (Normcore, 9 × 0.25 mm needles); Normcore spring tamper (lightest spring). Bottomless portafilter. No puck screen, leveler or RDT so far. |
+| Puck prep | Grind straight into the portafilter with a dosing ring on (since 2026-12-09: the dosing-cup flip caused one-sided channeling, see learnings.md); WDT (Normcore, 9 × 0.25 mm needles); tap on the mat; Normcore spring tamper (lightest spring). Bottomless portafilter. No puck screen, leveler or RDT so far. |
 | Scales | Two Timemore Black Mirrors: the large one for weighing beans and pour-over, the small one on the drip tray to weigh espresso output |
 | Kettle | Fellow Stagg EKG Pro (temperature-controlled) |
 | Pour-over | Ceramic Hario V60 02, with the Hario paper filters that came with it |
