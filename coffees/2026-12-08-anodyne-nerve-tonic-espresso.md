@@ -23,8 +23,8 @@
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-09 | 13 | 19 | 40 | 35 | 202 | Wide open | Creamy, green apple coming through, a bit of roastiness. Prep: ground straight into the portafilter (new prep, no dosing cup) | 4 | Yield 40 → 37 g, same grind |
-| 2 | 2026-12-10 | 13 | 19 | 36.5 | 33 | 202 | Wide open | Nice. Bottom of the basket soaked evenly. Roastiness vs #1: ? | 4 | ? |
+| 2 | 2026-12-10 | 13 | 19 | 36.5 | 33 | 202 | Wide open | Nice. Roastiness reduced vs #1; green apple dead center, no bite or sharpness. Bottom of the basket soaked evenly | 4 | Yield 36.5 → 33 g, same grind |
 
 ## Verdict
 
-In progress.
+In progress. For milk drinks, keep the shot at 19 g → 40 g: in a cortado on 2026-12-10 it was "perfection". Straight espresso is being dialed in at a lower yield.
