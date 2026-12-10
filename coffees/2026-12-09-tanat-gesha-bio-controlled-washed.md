@@ -22,6 +22,7 @@ Planned brew #1: 16 g / 240 g (1:15, roaster's ratio scaled to 16 g), grind 60, 
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-10 | 60 | 16 | 240 | 203 | Planned recipe (assumed followed): grinder cleared, pours onto coffee only, bloom 55 g + swirl, to 135/195/240 g at 0:30/1:00/1:30, final swirl | ? | Bright and zippy, made me smile. Couldn't pick out specific notes. Wife and I agree it beat POMA #2. | 4 | Pending: was the acidity pleasant or sharp, and how sweet? |
 
 ## Verdict
 

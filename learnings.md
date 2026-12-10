@@ -24,4 +24,5 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 ## My palate
 
 - Loves sweet, fruity coffees. Has been enjoying very light, tea-like coffees on V60.
+- **Rating anchors (2026-12-10):** 5 = a cup that stops you (Axil Papayo #1). 4 = really good, would happily drink again (Papayo #2, POMA #2, Tanat Gesha #1). 3 = fine but forgettable, something clearly missing (POMA #1, thin and watery). 2 = a flaw gets in the way. 1 = not worth finishing. Rate against these cups, not against an ideal.
 - Loved the floral, jasmine character of a washed Panama Geisha (El Pergamino) on V60.
