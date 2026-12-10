@@ -1,0 +1,28 @@
+# Blueprint Coffee — Penrose Espresso Blend
+
+| | |
+|---|---|
+| Roaster | Blueprint Coffee (St. Louis, MO) |
+| Origin / region | Blend: Guji, Ethiopia + Lake Atitlán, Guatemala |
+| Producer / farm | Kayon Mountain (Guji); various small producers near Tolimán (Atitlán) |
+| Variety | Heirloom, Bourbon, Catuai, Caturra |
+| Process | Washed, natural (as listed on the bag; which component is which not stated) |
+| Altitude | 1500–2200 m |
+| Roast level | Medium |
+| Roast date | 2026-12-02 |
+| Bag tasting notes | Chocolate, graham, dried fruit, toffee |
+| Bag size | |
+| Opened | 2026-12-10 (date first logged) |
+| Source | Bought |
+| Roaster's suggested recipe | Espresso: 17–21 g in, 34–42 g out (1:2.0), 27–35 s, 200°F (93.3°C), precision basket, 6 s low-pressure pre-infusion then 9 bar |
+
+## Espresso
+
+**Starting recipe (proposed 2026-12-10):** 19 g → 38 g (1:2.0), grind 13, 200°F, paddle wide open, ground straight into the portafilter. Based on the roaster's ratio and temperature, and on the last two medium roasts (Irving Farm 71 House, Anodyne Nerve Tonic), which did well at grind 12–13 and tasted a bit roasty at 39–40 g. The roaster's pre-infusion is saved for a later shot, to compare against a wide-open shot once the recipe is dialed in.
+
+| # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
+|---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+
+## Verdict
+
+In progress.
