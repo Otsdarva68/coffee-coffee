@@ -23,6 +23,7 @@
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-09 | 13 | 19 | 40 | 35 | 202 | Wide open | Creamy, green apple coming through, a bit of roastiness. Prep: ground straight into the portafilter (new prep, no dosing cup) | 4 | Yield 40 → 37 g, same grind |
+| 2 | 2026-12-10 | 13 | 19 | 36.5 | 33 | 202 | Wide open | Nice. Bottom of the basket soaked evenly. Roastiness vs #1: ? | 4 | ? |
 
 ## Verdict
 
