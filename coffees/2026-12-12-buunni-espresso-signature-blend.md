@@ -18,7 +18,7 @@
 
 ## Espresso
 
-**Starting recipe (proposed 2026-12-12, for ~2026-12-17):** 19 g → 37 g, grind 13, 202°F, paddle wide open, ground straight into the portafilter. Based on learnings.md (medium roasts taste better a few grams under 40 g for straight espresso) and the last three medium roasts (71 House, Nerve Tonic, Penrose), which all started well around grind 12–13. Resting about a week first, because shots from very fresh coffee run fast and change from day to day. The Ethiopian component and the berry/apple notes make it worth watching for fruit.
+**Starting recipe (proposed 2026-12-12, for ~2026-12-17):** 19 g → 37 g, grind 13, 202°F, paddle wide open, ground straight into the portafilter. Based on learnings.md (medium roasts taste better a few grams under 40 g for straight espresso) and the last two medium roasts (71 House, Nerve Tonic), which both did well around grind 12–13. Resting about a week first, because shots from very fresh coffee run fast and change from day to day. The Ethiopian component and the berry/apple notes make it worth watching for fruit.
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
