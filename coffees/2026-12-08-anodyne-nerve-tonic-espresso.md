@@ -24,6 +24,7 @@
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-09 | 13 | 19 | 40 | 35 | 202 | Wide open | Creamy, green apple coming through, a bit of roastiness. Prep: ground straight into the portafilter (new prep, no dosing cup) | 4 | Yield 40 → 37 g, same grind |
 | 2 | 2026-12-10 | 13 | 19 | 36.5 | 33 | 202 | Wide open | Nice. Roastiness reduced vs #1; green apple dead center, no bite or sharpness. Bottom of the basket soaked evenly | 4 | Yield 36.5 → 33 g, same grind |
+| 3 | 2026-12-12 | 13 | 19 | 33 | 51 | 202 | Wide open | Very dark and roasty, little clarity, only marginal sweetness. First drip at 11 s; even flow out of the basket. Ran 18 s slower than #2 despite less yield, with nothing else changed (dose, dial, temp, prep checked) | 3 | Control: repeat #2 (19 g → 36.5 g, grind 13). ~33 s → #3 was a fluke; much slower → the coffee has changed, go to 14 |
 
 ## Verdict
 
