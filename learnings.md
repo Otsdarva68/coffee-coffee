@@ -26,6 +26,8 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 ## Water
 
+- **Open question (2026-12-12, technique session): is soft water behind the thin, weak V60s?** Poland Spring is soft and low in minerals (ppm not measured yet). Every advent roaster card asks for harder water (POMA 90 ppm, Tanat 50 ppm, Nomad 70–110 ppm). Magnesium and calcium help pull flavour out of the coffee, and some bicarbonate softens acidity, so water that's too soft tends to give thin, flat, sharp cups. A likely contributor, but **not the whole story**: El Pergamino tasted lovely with the same water at the same recipe, then came out very weak on 2026-12-12, so something else changed there (bean age at 3–6 weeks, the new pouring technique, or both). Plan: a side-by-side on one non-advent coffee, Poland Spring vs remineralized water, everything else the same. Keep Poland Spring in the Synchronika regardless (added bicarbonate and hardness raise scale risk in the boilers).
+
 ## My palate
 
 - Loves sweet, fruity coffees. Has been enjoying very light, tea-like coffees on V60.
