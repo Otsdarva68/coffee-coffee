@@ -1,0 +1,27 @@
+# Nomad Coffee — Competición Tanzania Gesha
+
+| | |
+|---|---|
+| Roaster | Nomad Coffee (Barcelona, Spain) |
+| Origin / region | Tanzania: Mount Oldeani, Karatu |
+| Producer / farm | Leon Christianakis / Acacia Hills |
+| Variety | Gesha AA |
+| Process | Open fermentation, washed, dried on African drying beds to 12% moisture |
+| Altitude | 1750–1950 m |
+| Roast level | Light (advent calendar; not stated on bag) |
+| Roast date | |
+| Bag tasting notes | Oolong tea, yellow kiwi, citrus peel, bergamot |
+| Bag size | 32 g (2 × 16 g one-cup brews) |
+| Opened | 2026-12-12 (first logged; not yet brewed) |
+| Source | The Roasters Pack (advent calendar), bag 4 (days 7–8) |
+| Roaster's suggested recipe | Hario Mugen Switch, Hario V60 paper, 14 g / 210 g (1:15), medium (Fellow Ode Gen 1 setting 8), 93°C (~199°F). Pours: 70 g at 0:00 with the switch closed (~5 g/s); open the switch, to 140 g at 0:45 (~7 g/s); to 210 g at 1:20 (~5 g/s). Total drawdown 2:15. Water 70–110 ppm. |
+
+## V60
+
+Planned brew #1: 16 g / 240 g (1:15), grind **56**, 203°F, grinder cleared. No switch, so the first pour is a large bloom: 80 g at 0:00, slow (~5 g/s), swirl, wait; to 160 g at 0:45 (~7 g/s); to 240 g at 1:20 (~5 g/s); gentle swirl. Pours onto the coffee only. Expect drawdown around 2:45–3:00.
+
+| # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
+|---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+
+## Verdict
+

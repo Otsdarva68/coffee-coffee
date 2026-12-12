@@ -23,6 +23,9 @@ Planned brew #1: 16 g / 240 g (1:15, roaster's ratio scaled to 16 g), grind 60, 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
 | 1 | 2026-12-10 | 60 | 16 | 240 | 203 | Planned recipe (assumed followed): grinder cleared, pours onto coffee only, bloom 55 g + swirl, to 135/195/240 g at 0:30/1:00/1:30, final swirl | 2:30 | Bright and zippy, made me smile. Pleasant acidity, but very light body, not full or juicy. Couldn't pick out specific notes. Wife and I agree it beat POMA #2. | 4 | Grind 60 → 58, all else the same. |
+| 2 | 2026-12-12 | 60 | 15 | 240 (assumed) | 203 (assumed) | Meant to grind at 58 but ground at 60 by accident; only 15 g left in the bag | 2:30 | Very light, too much so | 3 | Bag finished. |
 
 ## Verdict
+
+Bright, zippy and pleasant (4/5 on #1), but light-bodied both times. Grind 60 drained in 2:30 at 16 g and 15 g: too coarse for this coffee on my V60. The planned finer brew (58) never happened. Next time with a washed Gesha, start finer than 60.
 
