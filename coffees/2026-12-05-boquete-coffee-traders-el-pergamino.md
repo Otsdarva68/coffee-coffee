@@ -24,7 +24,7 @@ Rows 1–2 were recalled on 2026-12-05, not logged at the time: drawdown and wat
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
 | 1 | Before 2026-12-05 | 55 | 15 | 250 | ? | Hoffmann one-cup | ? | Lovely: floral, jasmine | | |
 | 2 | Before 2026-12-05 | 58 | 30 | 500 | ? | Hoffmann's Ultimate V60 (his separate 30 g recipe, not the one-cup scaled up) | ? | Settled on 58 after a few two-cup brews | | |
-| 3 | 2026-12-12 | 55 | 15 | 250 | 200 | Hoffmann one-cup, new technique (pours onto the coffee only, swirl after bloom and last pour), grinder cleared. Beans 3–6 weeks old. | 3:30 | Very weak, could barely taste anything | 2 | Same recipe with the old wall pours (the other half of the technique A/B test) |
+| 3 | 2026-12-12 | 55 | 15 | 250 | 200 | Hoffmann one-cup, new technique (pours onto the coffee only, swirl after bloom and last pour), grinder cleared. Beans 3–6 weeks old. | 3:30 | Very weak, could barely taste anything | 2 | Two A/B tests, each brewed back to back on one day so bean age cancels out: (1) new vs old wall pours; (2) Poland Spring vs mineral water, once the packets arrive. |
 
 ## Verdict
 
