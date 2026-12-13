@@ -24,6 +24,7 @@
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-12 | 13 | 19 | 40 | 22 | 202 | Wide open | Way too sour (sink shot). No sign of channeling | 1 | Finer |
 | 2 | 2026-12-12 | 11 | 19 | 40 | 27 | 202 | Wide open | Channeled: flow suddenly jumped to ~3 g/s and pressure fell to 6 bar. Sour/salty and thin. Grounds looked low in the basket | 2 | Grind 12 and dose 20 g (keep 40 g out, 1:2.0) |
+| 3 | 2026-12-13 | 12 | 20 | 40 | 38 | 202 | Wide open | Sour. Body neither thin nor thick. No channeling reported | 2 | Yield 40 → 44 g (1:2.2), same grind and dose |
 
 ## Verdict
 
