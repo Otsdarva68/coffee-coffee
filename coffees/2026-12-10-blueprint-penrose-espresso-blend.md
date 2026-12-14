@@ -26,6 +26,7 @@
 | 2 | 2026-12-12 | 11 | 19 | 40 | 27 | 202 | Wide open | Channeled: flow suddenly jumped to ~3 g/s and pressure fell to 6 bar. Sour/salty and thin. Grounds looked low in the basket | 2 | Grind 12 and dose 20 g (keep 40 g out, 1:2.0) |
 | 3 | 2026-12-13 | 12 | 20 | 40 | 38 | 202 | Wide open | Sour. Body neither thin nor thick. No channeling reported | 2 | Yield 40 → 44 g (1:2.2), same grind and dose |
 | 4 | 2026-12-13 | 12 | 20 | 45 | 38 | 202 | Wide open | Much more balanced and round than #3. Still a bit of sourness/saltiness; bland and thin. Flow looked runny, with bubbles in the crema as it fell | 3 | Grind 12 → 11.5, same dose and yield |
+| 5 | 2026-12-14 | 11.5 | 20 | 45 | 47 (unsure) | 202 | Wide open | Nicer than #4, much less saltiness. Still flat: strength fine, but little sweetness or flavour | 3 | Temp 202 → 205°F, same grind, dose and yield |
 
 ## Verdict
 
