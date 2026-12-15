@@ -29,7 +29,10 @@
 | 5 | 2026-12-14 | 11.5 | 20 | 45 | 47 (unsure) | 202 | Wide open | Nicer than #4, much less saltiness. Still flat: strength fine, but little sweetness or flavour | 3 | Temp 202 → 205°F, same grind, dose and yield |
 | 6 | 2026-12-15 | 11.5 | 20 | 45 | 48 | 205 | Wide open | Slightly better flavour than #5. Unpleasant sourness at first, in the crema (not bitter); once that faded, not a terrible cup, with some berry | 3 | Roaster's pre-infusion: low flow for 6 s, then open. Stir before tasting |
 | 7 | 2026-12-15 | 11.5 | 20 | 45 | ~44 | 205 | First try at pre-infusion: paddle almost closed built no pressure; ~40% open built slowly then shot past 2 bar; eased back to hold 2–3 bar for ~6 s, then opened fully. After opening: ~3 g/s and never above 6 bar | Sour, borderline undrinkable | 2 | See chat 2026-12-15: learn the paddle before profiling again |
+| 8 | 2026-12-15 | 11.5 | 20 | 45 | not given | 205 | Wide open | Pretty good: acidity centered and wrapped up in berry flavour, not harsh or upfront like a sour shot | 4 | Done: as good as this coffee gets |
 
 ## Verdict
 
-In progress.
+Best recipe: **20 g → 45 g (1:2.25), grind 11.5, 205°F, paddle wide open** (#8, 4/5): acidity centered and wrapped in berry. Wouldn't buy it again.
+
+What it taught: despite the "medium" label it behaved like a light-leaning roast. It needed a finer grind (13 ran 22 s and sour), more dose and yield, and more heat than the roaster's 200°F, the opposite of 71 House and Nerve Tonic. Grind 11 at 19 g channeled. The one pre-infusion try (#7) failed: see learnings.md on the E61 paddle.
