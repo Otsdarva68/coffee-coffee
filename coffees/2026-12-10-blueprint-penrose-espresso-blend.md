@@ -28,6 +28,7 @@
 | 4 | 2026-12-13 | 12 | 20 | 45 | 38 | 202 | Wide open | Much more balanced and round than #3. Still a bit of sourness/saltiness; bland and thin. Flow looked runny, with bubbles in the crema as it fell | 3 | Grind 12 → 11.5, same dose and yield |
 | 5 | 2026-12-14 | 11.5 | 20 | 45 | 47 (unsure) | 202 | Wide open | Nicer than #4, much less saltiness. Still flat: strength fine, but little sweetness or flavour | 3 | Temp 202 → 205°F, same grind, dose and yield |
 | 6 | 2026-12-15 | 11.5 | 20 | 45 | 48 | 205 | Wide open | Slightly better flavour than #5. Unpleasant sourness at first, in the crema (not bitter); once that faded, not a terrible cup, with some berry | 3 | Roaster's pre-infusion: low flow for 6 s, then open. Stir before tasting |
+| 7 | 2026-12-15 | 11.5 | 20 | 45 | ~44 | 205 | First try at pre-infusion: paddle almost closed built no pressure; ~40% open built slowly then shot past 2 bar; eased back to hold 2–3 bar for ~6 s, then opened fully. After opening: ~3 g/s and never above 6 bar | Sour, borderline undrinkable | 2 | See chat 2026-12-15: learn the paddle before profiling again |
 
 ## Verdict
 
