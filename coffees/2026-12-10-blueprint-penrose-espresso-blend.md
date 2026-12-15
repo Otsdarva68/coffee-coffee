@@ -27,6 +27,7 @@
 | 3 | 2026-12-13 | 12 | 20 | 40 | 38 | 202 | Wide open | Sour. Body neither thin nor thick. No channeling reported | 2 | Yield 40 → 44 g (1:2.2), same grind and dose |
 | 4 | 2026-12-13 | 12 | 20 | 45 | 38 | 202 | Wide open | Much more balanced and round than #3. Still a bit of sourness/saltiness; bland and thin. Flow looked runny, with bubbles in the crema as it fell | 3 | Grind 12 → 11.5, same dose and yield |
 | 5 | 2026-12-14 | 11.5 | 20 | 45 | 47 (unsure) | 202 | Wide open | Nicer than #4, much less saltiness. Still flat: strength fine, but little sweetness or flavour | 3 | Temp 202 → 205°F, same grind, dose and yield |
+| 6 | 2026-12-15 | 11.5 | 20 | 45 | 48 | 205 | Wide open | Slightly better flavour than #5. Unpleasant sourness at first, in the crema (not bitter); once that faded, not a terrible cup, with some berry | 3 | Roaster's pre-infusion: low flow for 6 s, then open. Stir before tasting |
 
 ## Verdict
 
