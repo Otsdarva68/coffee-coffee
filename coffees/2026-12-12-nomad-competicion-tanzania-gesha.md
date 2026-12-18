@@ -23,6 +23,9 @@ Planned brew #1: 16 g / 240 g (1:15), grind **56**, 203°F, grinder cleared. No 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
 | 1 | 2026-12-18 | 56 | 16 | 240 | 203 | Planned recipe: grinder cleared, slow 80 g first pour + swirl, to 160 g at 0:45, to 240 g at 1:20, final swirl, pours onto the coffee only. Poland Spring. | 3:00 | Really weak: thin and watery, no distinct notes or sweetness | 3 | Hotter: 203 → 210°F, all else the same |
+| 2 | 2026-12-18 | 56 | 19.7 | 295 | 210 | Rest of the bag, scaled at 1:15: to 100 g at 0:00 (slow), 200 g at 0:45, 295 g at 1:20, final swirl. **No swirl after the bloom** (forgot), so less agitation. Grinder cleared, pours onto the coffee only. | 2:40 | Still thin, but a hint of what may be bergamot toward the end; could be mild bitterness, not unpleasant | 3 | Bag finished. |
 
 ## Verdict
+
+A quiet coffee on my setup: 3/5 twice. At 203°F it was thin and watery with no notes. At 210°F (and a larger brew) it was still thin, but a late hint of bergamot appeared and nothing turned harsh. Heat helped a little; the thinness held, which points to the water.
 
