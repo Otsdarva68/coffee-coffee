@@ -22,6 +22,7 @@ Planned brew #1: 16 g / 240 g (1:15), grind **56**, 203°F, grinder cleared. No 
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-18 | 56 | 16 | 240 | 203 | Planned recipe: grinder cleared, slow 80 g first pour + swirl, to 160 g at 0:45, to 240 g at 1:20, final swirl, pours onto the coffee only. Poland Spring. | 3:00 | Really weak: thin and watery, no distinct notes or sweetness | 3 | Hotter: 203 → 210°F, all else the same |
 
 ## Verdict
 
