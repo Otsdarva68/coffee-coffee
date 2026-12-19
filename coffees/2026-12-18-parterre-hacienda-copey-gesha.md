@@ -22,6 +22,7 @@ Planned brew #1: 16 g / 213 g (1:13.3), grind **58**, **199°F**, grinder cleare
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-19 | 58 | 16 | 213 | 199 | Planned recipe: grinder cleared, to 107 g at 0:00 (~8 g/s) + swirl, to 213 g at 1:00, final swirl. The first pour drained completely before 1:00, leaving the bed exposed. | 2:00 | A bit sour, not juicy or fruity. Opened up and got a bit sweeter as it cooled. Underwhelming for the coffee. | 3 | Grind 58 → 55, all else the same |
 
 ## Verdict
 
