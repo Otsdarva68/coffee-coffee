@@ -23,6 +23,9 @@ Planned brew #1: 16 g / 213 g (1:13.3), grind **58**, **199°F**, grinder cleare
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
 | 1 | 2026-12-19 | 58 | 16 | 213 | 199 | Planned recipe: grinder cleared, to 107 g at 0:00 (~8 g/s) + swirl, to 213 g at 1:00, final swirl. The first pour drained completely before 1:00, leaving the bed exposed. | 2:00 | A bit sour, not juicy or fruity. Opened up and got a bit sweeter as it cooled. Underwhelming for the coffee. | 3 | Grind 58 → 55, all else the same |
+| 2 | 2026-12-20 | 55 | 16 | 213 | 199 | Same pours. **Third Wave Water (light roast profile) instead of Poland Spring**, so two things changed (grind and water). | 2:15 | Very thin and bland, just a bit of acidity; a little better as it cooled | 3 | Bag finished. |
 
 ## Verdict
+
+Underwhelming for a coffee of this caliber: 3/5 twice. At grind 58 it ran fast (2:00) and sour; at 55 with Third Wave Water it ran 2:15 and came out thin and bland. Three numbers finer moved drawdown only 15 s on this two-big-pour recipe. Never got juicy or fruity.
 
