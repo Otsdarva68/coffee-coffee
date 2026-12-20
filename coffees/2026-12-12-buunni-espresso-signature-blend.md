@@ -23,6 +23,7 @@
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-17 | 13 | 19 | 39 | 33 | 202 | Wide open | Round, with some subtle sweetness, but no identifiable tasting notes. Very nice for a first shot | 4 | Yield 39 → 37 g, same grind |
+| 2 | 2026-12-19 | 13 | 19 | 39 | 35 | 202 | Wide open | Slight, unpleasant saltiness up front, strongest with crema in the sip (stirred, but crema re-forms on top) | 4 | Yield 39 → 43–44 g, same grind |
 
 ## Verdict
 
