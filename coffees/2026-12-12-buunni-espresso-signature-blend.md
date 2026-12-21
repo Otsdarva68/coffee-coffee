@@ -25,6 +25,7 @@
 | 1 | 2026-12-17 | 13 | 19 | 39 | 33 | 202 | Wide open | Round, with some subtle sweetness, but no identifiable tasting notes. Very nice for a first shot | 4 | Yield 39 → 37 g, same grind |
 | 2 | 2026-12-19 | 13 | 19 | 39 | 35 | 202 | Wide open | Slight, unpleasant saltiness up front, strongest with crema in the sip (stirred, but crema re-forms on top) | 4 | Yield 39 → 43–44 g, same grind |
 | 3 | 2026-12-20 | 13 | 19 | 44 | 35 | 202 | Wide open | Still salty and unpleasant; more yield didn't fix it | 3 | Grind 13 → 12, keep 44 g |
+| 4 | 2026-12-21 | 12 | 19 | 44 | 45 | 202 | Wide open | Much better: the salt is gone. A touch of roast/bitterness coming through. Crema on this roast is particularly unpleasant | 4 | Yield 44 → 42 g, same grind |
 
 ## Verdict
 
