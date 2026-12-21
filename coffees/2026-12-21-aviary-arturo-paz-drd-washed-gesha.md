@@ -18,7 +18,7 @@
 
 ## V60
 
-Planned brew #1: 16 g / 272 g (1:17), grind **50**, **205°F**, grinder cleared. Bloom 50 g at 0:00 + swirl; to 160 g at 0:30 and to 272 g at 1:00, both gentle pours in the center; gentle final swirl. Expect drawdown around 2:45–3:15. Judge it again after 5–10 min.
+Planned brew #1: 16 g / 272 g (1:17), grind **50**, **205°F**, Poland Spring, grinder cleared. Bloom 50 g at 0:00 + swirl; to 160 g at 0:30 and to 272 g at 1:00, both gentle pours in the center; gentle final swirl. Expect drawdown around 2:45–3:15. Judge it again after 5–10 min.
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
