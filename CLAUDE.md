@@ -22,7 +22,7 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 | Scales | Two Timemore Black Mirrors: the large one for weighing beans and pour-over, the small one on the drip tray to weigh espresso output |
 | Kettle | Fellow Stagg EKG Pro (temperature-controlled) |
 | Pour-over | Ceramic Hario V60 02, with the Hario paper filters that came with it |
-| Water | Poland Spring (soft, low-mineral spring water), in both the kettle and the Synchronika |
+| Water | **Kettle / V60:** Third Wave Water, light-roast profile, mixed into distilled water (default since 2026-12-21: brighter, clearer cups than Poland Spring in a same-day test). **Synchronika:** Poland Spring (soft, low-mineral spring water). |
 
 Units: grams, seconds, °F. Write ratios as 1:x.
 
