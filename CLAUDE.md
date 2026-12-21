@@ -46,7 +46,7 @@ I've only ever pulled with the paddle wide open. I want to try profiles, and I s
 
 ### V60 (light roasts)
 
-- **Hoffmann one-cup:** 15 g coffee / 250 g water (~1:16.7). Bloom with 50 g and swirl; pour to 100 g at 0:45, 150 g at 1:10, 200 g at 1:20, 250 g at 1:30; gentle swirl; drawdown done around 3:00.
+- **Hoffmann one-cup:** 15 g coffee / 250 g water (~1:16.7), 203°F, medium-fine. Bloom with 50 g, swirl at 0:10; pour to 100 g at 0:45, 150 g at 1:10, 200 g at 1:30, 250 g at 1:50; gentle swirl at 2:00; drawdown done around 3:00. Full step-by-step in `notes/v60-recipes.md`.
 - Grind: DF64 **55** for one cup (15 g); **58** for two cups (30 g).
 - Water temperature: start from the roaster's card for each coffee.
 - Ceramic holds a lot of heat: preheat the V60 well, or the early pours lose temperature.
