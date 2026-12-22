@@ -1,6 +1,6 @@
 # New coffee intake
 
-Paste this into the chat: the Pour-over log for a V60 coffee, the Espresso log for an espresso coffee (or use the "New coffee card" form, which produces the same text). Leave out anything the bag doesn't say, and fill in whichever recipe block the roaster gives. One coffee file per bag: each session writes only its own section (V60 or Espresso) of `coffees/<file>.md`.
+Paste this into the chat: the Pour-over log for a V60 coffee, the Espresso log for an espresso coffee (or use the "New coffee card" form, https://claude.ai/artifact/SqTHLKL3ztdxmnEbjFKaAP, which produces the same text). Leave out anything the bag doesn't say, and fill in whichever recipe block the roaster gives. One coffee file per bag: each session writes only its own section (V60 or Espresso) of `coffees/<file>.md`.
 
 ```
 New coffee for the log

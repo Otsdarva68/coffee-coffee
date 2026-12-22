@@ -4,7 +4,7 @@ Recipes worth keeping, as the user gave them. Add new ones as their own section.
 
 ## James Hoffmann: "A Better 1 Cup V60 Technique" (one cup)
 
-Not the same recipe as his "Ultimate V60" (30 g, two cups); that one isn't saved yet.
+Not the same recipe as his "Ultimate V60" (30 g, two cups); that one isn't saved yet: the user said they'd paste its pour schedule (and more recipes later).
 
 | | |
 |---|---|
