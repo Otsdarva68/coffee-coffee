@@ -27,6 +27,12 @@
 | 3 | 2026-12-20 | 13 | 19 | 44 | 35 | 202 | Wide open | Still salty and unpleasant; more yield didn't fix it | 3 | Grind 13 → 12, keep 44 g |
 | 4 | 2026-12-21 | 12 | 19 | 44 | 45 | 202 | Wide open | Much better: the salt is gone. A touch of roast/bitterness coming through. Crema on this roast is particularly unpleasant | 4 | Yield 44 → 42 g, same grind |
 
+**Open threads (2026-12-21):**
+- Next shot: grind 12, 19 g → 42 g, 202°F, wide open, to trim the touch of roast from #4. If saltiness returns, 44 g is the recipe.
+- Once the recipe settles: the technique session's same-day pair, one wide-open and one profiled shot at the same grind and yield. Profile: paddle at −90° until drops cover most of the basket (or ~5 s after the first drip), then open to +30° over ~3 s. Log where the first drips form.
+- Optional, as its own shot: crema skim test (see learnings.md).
+- From now on, put days off roast in the Date column, e.g. "2026-12-22 (12 d)" (roasted 2026-12-10).
+
 ## Verdict
 
 In progress.

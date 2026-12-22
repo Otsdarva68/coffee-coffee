@@ -9,6 +9,7 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 - Light, tea-like roasts go in the V60. In December 2026 I'm working through **The Roasters Pack** advent calendar (a gift from my wife): 12 premium coffees from different roasters around the world, in 32 g bags, mostly very light roasts, brewed on the V60.
 - Long-term goal: sweet, fruity light-roast espresso, probably with the help of flow profiling.
 - I'm a big fan of James Hoffmann and an even bigger fan of Scott Rao: blooming espresso, the Rao allongé, Filter 3, his work on the science of extraction. Feel free to draw on their methods and name them; Rao's light-roast espresso techniques are natural experiments for my fruity-espresso goal.
+- I'm on US Eastern time: date brew logs by Eastern time, not UTC.
 - **Ask me questions through the clickable menu** (the multiple-choice question tool), not as plain text in chat. Offer the likely answers as options; I can type my own if none fit. This goes for every question: taste, missing bag details, which next step to take.
 
 ## Gear
