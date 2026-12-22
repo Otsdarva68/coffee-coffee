@@ -21,10 +21,11 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   |---|---|
   | Irving Farm 71 House | A few grams under 40 g: roasty at 39–40 g; grind 12–13 |
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
-  | Buunni Signature | 19 g → 44 g, grind 12, 45 s; salty at 39–44 g on grind 13 |
+  | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
-  For milk drinks, 40 g has worked (Nerve Tonic cortado).
+  For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
+- **Salty or sour: fix the grind first, then trim the yield (2026-12-22, Buunni).** At grind 13, raising the yield didn't remove the saltiness; grind 12 did. Dropping from 44 to 40 g at grind 12 then took it from 4/5 to 5/5.
 - **Time (from experience before this log):** medium and medium-dark roasts taste best at 28–38 s, often past 35 s. Shots at 25–30 s come out sour unless the roast is very dark.
 - **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind.
 

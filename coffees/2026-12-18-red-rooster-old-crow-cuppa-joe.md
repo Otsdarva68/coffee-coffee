@@ -24,9 +24,9 @@
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-22 (6 d) | 13 | 19 | 40 | not timed | 202 | Wide open | Pretty nice: round and sweet, berry flavors, good body. A touch of sourness up front | 4 | Grind 13 → 12, keep 40 g |
 
-Shot 1: stopped a bit late (planned 37 g). Temp and profile assumed from the starting recipe.
+Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
-**Water change (2026-12-22):** the reservoir now holds Third Wave Water, espresso machine profile, but the brew boiler (0.75 L) still held Poland Spring. Treat #1 as Poland Spring; the next shots are a shifting mix, so a change in taste may come from the water as well as the grind.
+**Water change (2026-12-22):** the reservoir now holds Third Wave Water, espresso machine profile, but the brew boiler (0.75 L) still held Poland Spring. Treat #1 as Poland Spring; the next shots are a shifting mix, at first still mostly Poland Spring (no flush, to save water). By calculation about a quarter new water after 3 shots, so read the next 2–3 shots as grind changes; a later drift at a fixed recipe points to the water.
 
 ## Verdict
 
