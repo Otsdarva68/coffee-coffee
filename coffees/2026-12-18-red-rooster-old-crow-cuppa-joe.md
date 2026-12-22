@@ -12,7 +12,7 @@
 | Roast date | 2026-12-16 |
 | Bag tasting notes | Blackberry compote, trail mix, sweetheart cherry, dark chocolate |
 | Bag size | |
-| Opened | 2026-12-18 (date first logged; resting until ~2026-12-23 before the first shot) |
+| Opened | 2026-12-18 (date first logged; first shot 2026-12-22) |
 | Source | Bought |
 | Roaster's suggested recipe | |
 
@@ -22,6 +22,11 @@
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+| 1 | 2026-12-22 (6 d) | 13 | 19 | 40 | not timed | 202 | Wide open | Pretty nice: round and sweet, berry flavors, good body. A touch of sourness up front | 4 | Grind 13 → 12, keep 40 g |
+
+Shot 1: stopped a bit late (planned 37 g). Temp and profile assumed from the starting recipe.
+
+**Water change (2026-12-22):** the reservoir now holds Third Wave Water, espresso machine profile, but the brew boiler (0.75 L) still held Poland Spring. Treat #1 as Poland Spring; the next shots are a shifting mix, so a change in taste may come from the water as well as the grind.
 
 ## Verdict
 

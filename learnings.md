@@ -21,7 +21,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   |---|---|
   | Irving Farm 71 House | A few grams under 40 g: roasty at 39–40 g; grind 12–13 |
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
-  | Buunni Signature | 19 g → 44 g, grind 12, 45 s; salty at 39–44 g on grind 13 (still dialing in) |
+  | Buunni Signature | 19 g → 44 g, grind 12, 45 s; salty at 39–44 g on grind 13 |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado).
@@ -35,7 +35,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 - **When to open: once drops show across most of the basket** (or ~5 s after the first drip if one spot keeps leading), over ~3 s. Rao's blooming espresso starts the same way: saturate the whole puck before raising the flow. Opening on the very first drip probably sent most of the flow through the part that was already wet: Nerve Tonic #4 dripped from one spot at ~15 s, then tasted sour and bitter together (3/5).
 - **Grind:** keep the wide-open grind for a coffee's first profiled shot, pulled the same day as a wide-open shot; go finer only if it tastes sour. A soaked puck resists less: Penrose #7 (grind 11.5) ran ~3 g/s, never passed 6 bar and tasted sour.
 - **Watch for** a sudden jump in pressure or flow while opening, which can crack the puck and cause a channel. Learn a profile on a familiar coffee, not a new one.
-- **Next:** wide-open vs profiled on Buunni Signature.
+- **Next:** wide-open vs profiled on Red Rooster Old Crow, once its recipe settles (Buunni is finished).
 
 ### Open questions
 
@@ -81,7 +81,7 @@ The user chose not to send these yet:
 
 - **V60: Third Wave Water, light-roast profile, in distilled water (decided 2026-12-21).** In a same-day test (El Pergamino #4–5, grind 55, 203°F, 3:15 both) it gave a brighter cup with clearer juice and acidity than Poland Spring. Both rated 4/5 and neither was thin, so water alone doesn't explain the thin cups; Parterre #2 was thin on Third Wave Water too.
 - **Why it matters:** magnesium and calcium help pull flavour out, and some bicarbonate softens acidity. Poland Spring is soft (ppm not measured), and the roaster cards for POMA (90 ppm), Tanat (50) and Nomad (70–110) ask for harder water.
-- **Synchronika: Poland Spring only.** Added hardness and bicarbonate raise the scale risk in the boilers.
+- **Synchronika: Third Wave Water, espresso machine profile, from 2026-12-22** (replaces "Poland Spring only"). The maker lists magnesium sulfate, calcium citrate and potassium bicarbonate, with no chlorides (which corrode boilers), and says it doesn't add to limescale; user tests on Home-Barista suggest a small scale potential. So scale risk is low, not zero. All espresso logged before this date was on Poland Spring. The 0.75 L brew boiler blends old and new water, so the change is gradual: by calculation about half new after ~0.5 L through the group, ~85% after 1.5 L. **Open:** what it does to taste, and whether old recipes still hold.
 
 ## My palate
 
