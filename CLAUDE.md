@@ -33,17 +33,19 @@ Wording: in espresso, "long" and "short" describe the ratio (a long shot has mor
 
 ### Espresso (medium / medium-dark)
 
-- **19 g in → 40 g out (~1:2.1), 28–38 s**, flow control wide open, grind usually **14–15** on the DF64.
+- **First shot of a new coffee: 19 g in → 37–40 g out (~1:2), grind 13** on the DF64, flow control wide open. Best shots since the 2026-12-09 puck prep fix landed at grind 11.5–13; the older 14–15 settings predate it.
+- Let the first shot decide the direction: roasty or bitter → lower the yield; sour or salty → finer first, then more yield or heat. The best yield varies by coffee (36.5–45 g so far), and the "medium" label doesn't predict it.
 - Brew temperature: **202°F** by default, lower for darker roasts. The Synchronika sets temperature precisely and easily, so I use it as a fine-tuning lever after grind and ratio.
-- Time is a result, not a target. On my setup the usual "25–30 s" rule does not hold: shots in that window come out sour unless the roast is very dark, and many coffees pull best past 35 s. Don't steer me back toward 25–30 s; judge by taste.
+- Time is a result, not a target; good shots usually take 28–38 s, sometimes longer. On my setup the usual "25–30 s" rule does not hold: shots in that window come out sour unless the roast is very dark, and many coffees pull best past 35 s. Don't steer me back toward 25–30 s; judge by taste.
 
 ### Flow profiling (new territory)
 
-I've only ever pulled with the paddle wide open. I want to try profiles, and I suspect they'll matter more for light roasts than for my medium/medium-dark coffees. When suggesting a profile:
+I've pulled two profiled shots so far (Blueprint Penrose #7, Anodyne Nerve Tonic #4); neither beat wide open yet. I suspect profiles will matter more for light roasts than for my medium/medium-dark coffees. When suggesting a profile:
 
-- Give paddle positions and timings as steps I can follow mid-shot.
-- Introduce one profile at a time and compare it against a wide-open shot of the same coffee.
-- Log the profile in plain words in the brew table (e.g. "low flow until first drops, then open").
+- Give paddle positions and timings as steps I can follow mid-shot. Paddle as a clock face: 2 o'clock (+30°) = wide open, 4:30 (−45°) ≈ 4 g/s, 6 o'clock (−90°) ≈ 3 g/s, 10 o'clock = closed (flows measured with water only).
+- Pre-infusion on this machine goes by flow and drops, not gauge pressure: stay at low flow until drops show across most of the basket (or ~5 s after the first drip if one spot leads), then open over ~3 s.
+- Introduce one profile at a time and compare it against a wide-open shot of the same coffee, same day and same grind.
+- Log the profile in plain words with the paddle angle (e.g. "−90° until drops across the basket, then open to +30° over 3 s").
 
 ### V60 (light roasts)
 
@@ -51,6 +53,9 @@ I've only ever pulled with the paddle wide open. I want to try profiles, and I s
 - Grind: DF64 **55** for one cup (15 g); **58** for two cups (30 g).
 - Water temperature: start from the roaster's card for each coffee.
 - Ceramic holds a lot of heat: preheat the V60 well, or the early pours lose temperature.
+- **Clear the grinder before every V60 grind** (several bellows pumps, a few seconds' empty run): espresso grounds left in the DF64 are the likely cause of an astringent edge.
+- Pour onto the coffee only, staying ~1 cm inside the edge, not onto the paper walls. (In use since 2026-12-09; the side-by-side against wall pours is still pending.)
+- Taste again after 5–10 minutes of cooling and rate then: light roasts open up as they cool.
 
 ### 32 g bags: one or two chances per coffee
 
@@ -64,9 +69,10 @@ Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and
 ## Repo layout
 
 - `coffees/` — one file per bag, named `YYYY-MM-DD-roaster-coffee.md` (date opened, or the date first logged when that's unknown). Bean info, brew log tables, verdict. Start new ones from `templates/coffee.md`.
+- `templates/` — `coffee.md` (starting point for a new coffee file) and `coffee-intake.md` (the form I paste into chat for a new bag, with a link to the web version).
 - `learnings.md` — what holds across coffees: patterns about my grinder, machine, water and palate. The most valuable file here: **read it before giving advice.**
 - `projects/` — one file per experiment, `projects/<name>.md`: goal, plan, results, conclusion. Created when the first project starts.
-- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session) or bean-buying research (master session).
+- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session) or bean-buying research (master session). Pending tests are listed in `technique-open-threads.md`.
 - `CLAUDE.md` — this file: who I am, my gear, defaults, and how to work.
 
 ## Sessions
