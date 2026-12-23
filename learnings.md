@@ -48,7 +48,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 - **Clear the grinder before every V60 (2026-12-06 to 12-22).** Early V60s often had bitter or astringent first sips; on Papayo #2 it was still there after ~5 min of cooling, so it wasn't just heat. Since clearing started (several bellows pumps, a few seconds' empty run), no astringent edge in about 10 brews (POMA, Tanat, Nomad, Parterre, El Pergamino #3–5). Likely cause: leftover espresso grounds. If it returns, suspect over-extracted fines and go 2 numbers coarser.
 - **Pour onto the coffee, not the paper walls (since 2026-12-09; not yet proven).** Circles ~1 cm inside the edge of the slurry, a swirl after the bloom and a gentle one after the last pour (Hoffmann; Rao's "spin"). Why: water on the walls runs down the ribs, skips the bed and dilutes the cup. Results are mixed: POMA #2 improved (3 → 4) but its dose changed too; El Pergamino #3 was very weak (2/5) with 3–6-week-old beans. A clean old-vs-new test on El Pergamino is pending.
-- **Drawdown at a given grind is a per-coffee clue, not a constant (2026-12-05 to 12-20).** Grind 60: 2:30 (Tanat), 2:45–3:00 (Papayo), 3:15 (POMA, 16 g), 3:30 (POMA, 18 g). Grind 58 drained Parterre in only 2:00 (sour); 55 slowed it to just 2:15, so with two big pours the recipe may set the pace as much as the grind.
+- **Drawdown at a given grind is a per-coffee clue, not a constant (2026-12-05 to 12-20).** Grind 60: 2:30 (Tanat), 2:45–3:00 (Papayo), 3:15 (POMA, 16 g), 3:30 (POMA, 18 g). Grind 58 drained Parterre in only 2:00 (sour); 55 slowed it to just 2:15, so with two big pours the recipe may set the pace as much as the grind. Aviary agrees (2026-12-23): 2:15 even at grind 50 (bloom + two big pours), yet it was not very sour and rated 4/5, so a fast drawdown alone does not mean a bad cup.
 - **Very light roasts can take near-boiling water (2026-12-18, Nomad #2, on Poland Spring).** 210°F didn't turn it harsh, but it didn't cure the thin body either.
 
 ### Open question: thin cups
@@ -89,7 +89,7 @@ The user chose not to send these yet:
 
 - Loves sweet, fruity coffees. Enjoys very light, tea-like coffees on V60, and loved the floral, jasmine character of a washed Panama Geisha (El Pergamino).
 - **Prefers erring bitter over sour, almost always (2026-12-20, Buunni #3).** When a shot is unbalanced, steer toward more extraction: finer, more yield or hotter.
-- **Taste light roasts again once they've cooled (2026-12-18, Nomad #2):** tea and citrus came through and the rating rose from 3 to 4. Give the verdict after 5–10 minutes, not on the first hot sips.
+- **Taste light roasts again once they've cooled (2026-12-18, Nomad #2):** tea and citrus came through and the rating rose from 3 to 4. Aviary #1 (2026-12-23) did the same: papery while hot, honey and pineapple once cooler. Give the verdict after 5–10 minutes, not on the first hot sips.
 - **Rating anchors (2026-12-10).** Rate against these cups, not against an ideal:
   - 5 = a cup that stops you (Axil Papayo #1)
   - 4 = really good, would happily drink again (Papayo #2, POMA #2, Tanat #1)

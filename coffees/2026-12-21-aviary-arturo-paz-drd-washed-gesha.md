@@ -18,12 +18,13 @@
 
 ## V60
 
-**Status (2026-12-22): brew #1 not yet logged.** Waiting on its drawdown time and taste (hot, and again after 5–10 min); then pick one change for brew #2.
+**Status (2026-12-23): brew #1 logged (4/5). Next: brew #2, the last of the bag.** Same recipe as #1 with grind 50 → **46**. Smell and sip the paper rinse water first; if it tastes papery, rinse again.
 
-Planned brew #1: 16 g / 272 g (1:17), grind **50**, **205°F**, Third Wave Water (light roast profile assumed) diluted to 1/3 strength, close to the card, grinder cleared. Bloom 50 g at 0:00 + swirl; to 160 g at 0:30 and to 272 g at 1:00, both gentle pours in the center; gentle final swirl. Expect drawdown around 2:45–3:15. Judge it again after 5–10 min.
+Planned brew #1: 16 g / 272 g (1:17), grind **50**, **205°F**, Third Wave Water (light roast profile) diluted to 1/3 strength, close to the card, grinder cleared. Bloom 50 g at 0:00 + swirl; to 160 g at 0:30 and to 272 g at 1:00, both gentle pours in the center; gentle final swirl. Expect drawdown around 2:45–3:15. Judge it again after 5–10 min.
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-23 | 50 | 16 | 272 | 205 | Planned recipe (assumed followed): grinder cleared, bloom 50 g + swirl, gentle center pours to 160 g at 0:30 and 272 g at 1:00, final swirl. Third Wave Water (light roast profile) at 1/3 strength. | 2:15 | Surprisingly OK. Papery/cardboard ("a bit stale") while hot; honey and pineapple came through as it cooled. Not very sour. Wants more sweetness and fruit. | 4 | Grind 50 → 46, all else the same |
 
 ## Verdict
 
