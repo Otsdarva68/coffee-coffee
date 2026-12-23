@@ -22,7 +22,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Irving Farm 71 House | A few grams under 40 g: roasty at 39–40 g; grind 12–13 |
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
-  | Red Rooster Old Crow | 19 g → 40 g, grind 12, 31 s (5/5); a touch sour on grind 13 |
+  | Red Rooster Old Crow | 19 g → 40 g, grind 12, 31 s (5/5, but a repeat was sour, 3/5); a touch sour on grind 13; still dialing in |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).

@@ -24,6 +24,9 @@
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-22 (6 d) | 13 | 19 | 40 | not timed | 202 | Wide open | Pretty nice: round and sweet, berry flavors, good body. A touch of sourness up front | 4 | Grind 13 → 12, keep 40 g |
 | 2 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Beautiful once past the first sip with crema: very sweet, with a detectable berry finish | 5 | Keep the recipe; skim the crema off one shot and taste it separately |
+| 3 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Pretty sour and unpleasant, through the whole cup | 3 | Grind 12 → 11.5, keep 40 g; watch the flow |
+
+Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so the cause is unclear. Whether flow, warm-up or flush differed wasn't established.
 
 Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
@@ -31,4 +34,4 @@ Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
 ## Verdict
 
-In progress. Recipe found: **19 g → 40 g, grind 12, 202°F, paddle wide open** (#2, 31 s, 5/5): very sweet, berry finish. The closest yet to the sweet, fruity espresso goal.
+In progress. Best shot so far: **19 g → 40 g, grind 12, 202°F, paddle wide open** (#2, 31 s, 5/5): very sweet, berry finish. Not yet repeatable: #3 at the same settings came out sour (3/5). The closest yet to the sweet, fruity espresso goal.
