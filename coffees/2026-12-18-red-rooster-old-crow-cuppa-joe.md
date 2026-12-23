@@ -24,7 +24,7 @@
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 | 1 | 2026-12-22 (6 d) | 13 | 19 | 40 | not timed | 202 | Wide open | Pretty nice: round and sweet, berry flavors, good body. A touch of sourness up front | 4 | Grind 13 → 12, keep 40 g |
 | 2 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Beautiful once past the first sip with crema: very sweet, with a detectable berry finish | 5 | Keep the recipe; skim the crema off one shot and taste it separately |
-| 3 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Pretty sour and unpleasant, through the whole cup | 3 | Grind 12 → 11.5, keep 40 g; watch the flow |
+| 3 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Pretty sour and unpleasant, through the whole cup | 3 | Tiebreaker: repeat at grind 12, same everything; watch the flow. Sour again → 11.5 |
 
 Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so the cause is unclear. Whether flow, warm-up or flush differed wasn't established.
 
