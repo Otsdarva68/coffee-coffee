@@ -25,8 +25,9 @@
 | 1 | 2026-12-22 (6 d) | 13 | 19 | 40 | not timed | 202 | Wide open | Pretty nice: round and sweet, berry flavors, good body. A touch of sourness up front | 4 | Grind 13 → 12, keep 40 g |
 | 2 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Beautiful once past the first sip with crema: very sweet, with a detectable berry finish | 5 | Keep the recipe; skim the crema off one shot and taste it separately |
 | 3 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Pretty sour and unpleasant, through the whole cup | 3 | Tiebreaker: repeat at grind 12, same everything; watch the flow. Sour again → 11.5 |
+| 4 | 2026-12-24 (8 d) | 12 | 19 | 40 | 29 | 202 | Wide open | Much better than #3, sweetness restored. A lot of acid and brightness up front, a bit more than wanted. Blonded more on the left side of the basket (seen from the front) | 4 | Bring back WDT, everything else the same |
 
-Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so the cause is unclear. Whether flow, warm-up or flush differed wasn't established.
+Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so grind alone doesn't explain it. On 2026-12-24 the user said #3 definitely channeled.
 
 Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
@@ -34,4 +35,4 @@ Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
 ## Verdict
 
-In progress. Best shot so far: **19 g → 40 g, grind 12, 202°F, paddle wide open** (#2, 31 s, 5/5): very sweet, berry finish. Not yet repeatable: #3 at the same settings came out sour (3/5). The closest yet to the sweet, fruity espresso goal.
+In progress. Best shot so far: **19 g → 40 g, grind 12, 202°F, paddle wide open** (#2, 31 s, 5/5): very sweet, berry finish. Not yet repeatable: the same settings gave 3/5 (#3, sour, channeled) and 4/5 (#4, bright, one-sided blonding). The closest yet to the sweet, fruity espresso goal.
