@@ -8,7 +8,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 - **Grind straight into the portafilter; the dosing-cup flip caused one-sided channeling (2026-12-06 to 12-09, most coffees).** Early flow always started at 2 o'clock while most of the basket barely dripped for 20+ s, and the cup was muddy (sour, bitter and good flavours mixed) even when the numbers looked right. Proof: turning the portafilter 180° for the flip alone moved the channel to the opposite side. Ruled out: shower screen, group level, basket, tamp, tap and WDT (doing or skipping it changed nothing). Stirring the grounds in the cup before the flip didn't help. Since the fix, the basket wets evenly and cups have much more clarity (first seen on Nerve Tonic #1, 4/5).
 - **Flow control makes weak spots worse (likely).** The lighter E61 spring in the flow control kit softens the start of the shot less, so with the paddle wide open a weak spot can get forced open before the rest of the puck is wet.
-- **WDT isn't needed with this prep (2026-12-09, 71 House, Nerve Tonic).** Grounds land without clumps, and 4 shots without WDT wet evenly. If channeling comes back (much finer grind, clumpier coffee), bring WDT back first. **Being tested (2026-12-24, Old Crow #3–4):** some channeling is back at grind 12 without WDT, this time blonding first on the left, not at 2 o'clock like the old flip channel. WDT returns on the next shot.
+- **WDT isn't needed with this prep (2026-12-09, 71 House, Nerve Tonic).** Grounds land without clumps, and 4 shots without WDT wet evenly. If channeling comes back (much finer grind, clumpier coffee), bring WDT back first. **Being tested (2026-12-24, Old Crow #3–4):** some channeling is back at grind 12 without WDT, this time blonding first on the left, not at 2 o'clock like the old flip channel. #5 (2026-12-24) then ran perfectly uniform without WDT, so WDT was not tried and the cause is open.
 - **An even puck makes the window of good shots much wider (2026-12-10, Nerve Tonic, 71 House).** Good shots used to feel "razor thin"; now small changes in yield or grind still taste good. Dial in by taste in normal steps, not tiny ones.
 - **Grind settings and shot times from before 2026-12-09 are unreliable** as references: channeling distorted them.
 
@@ -22,13 +22,13 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Irving Farm 71 House | A few grams under 40 g: roasty at 39–40 g; grind 12–13 |
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
-  | Red Rooster Old Crow | 19 g → 40 g, grind 12, 31 s (5/5, but repeats gave 3/5 and 4/5 with signs of channeling); a touch sour on grind 13; still dialing in |
+  | Red Rooster Old Crow | 19 g → 40 g, grind 12, 31 s (5/5, then 3/5, 4/5 and 2/5 at the same settings as shots sped up to 27 s; going finer); a touch sour on grind 13; still dialing in |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
 - **Salty or sour: fix the grind first, then trim the yield (2026-12-22, Buunni).** At grind 13, raising the yield didn't remove the saltiness; grind 12 did. Dropping from 44 to 40 g at grind 12 then took it from 4/5 to 5/5. Old Crow agrees on the grind (2026-12-23): 13 → 12 at the same 40 g cleared a touch of sourness, 4/5 to 5/5.
 - **Time (from experience before this log):** medium and medium-dark roasts taste best at 28–38 s, often past 35 s. Shots at 25–30 s come out sour unless the roast is very dark.
-- **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind.
+- **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind. **First data (Old Crow, grind 12, 19 g → 40 g):** 31, 31, 29, 27 s from day 7 to day 8, and sourer at the end, which fits "finer as it ages". The machine water was changing over the same days, so it isn't a clean test.
 
 ### Flow profiling (E61 paddle)
 
