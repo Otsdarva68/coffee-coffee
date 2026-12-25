@@ -28,10 +28,10 @@
 | 4 | 2026-12-24 (8 d) | 12 | 19 | 40 | 29 | 202 | Wide open | Much better than #3, sweetness restored. A lot of acid and brightness up front, a bit more than wanted. Blonded more on the left side of the basket (seen from the front) | 4 | Bring back WDT, everything else the same |
 | 5 | 2026-12-24 (8 d) | 12 | 19 | 40 | 27 | 202 | Wide open | Sour and gross. Basket flow perfectly uniform (no WDT) | 2 | Grind 12 → 11, keep 40 g |
 | 6 | 2026-12-25 (9 d) | 11 | 19 | 40 | 43 | 202 | Wide open | Much better: a strong wave of chocolate first, then centered berry sweetness | 5 | Repeat at 11 to confirm; if it speeds up and sours, 10.5 |
-| 7 | 2026-12-25 (9 d) | 11 | 19 | 40 | 42 | 202 | Wide open | Quite sour except the first sip, which was nice. Very little sweetness | 2 | Keep the recipe; full warm-up (45+ min) |
+| 7 | 2026-12-25 (9 d) | 11 | 19 | 40 | 42 | 202 | Wide open | Quite sour except the first sip, which was nice. Very little sweetness | 2 | Keep the recipe; 15 min timed warm-up, portafilter locked in |
 | 8 | 2026-12-25 (9 d) | 11 | 19 | 40 | 35 | 202 | Wide open | Still sour, less than #7. Very little sweetness | 3 | Same as #7 |
 
-**Pattern across #2–8 (2026-12-25):** both 5/5 shots (#2, #6) were the first coffee of the day. #3, #4, #5, #7 and #8 were all logged later in the day, and all were sour or too bright. For #7–8 the user confirms a shorter machine warm-up than #6 and having eaten or drunk something in between. Suspects: a group and portafilter that aren't fully hot, and the palate. Hold the recipe fixed until these are tested.
+**Pattern across #2–8 (2026-12-25):** both 5/5 shots (#2, #6) were the first coffee of the day, after a warm-up the user puts at 10–15 min. #3–5 and #7–8 were later in the day, and all were sour or too bright. For #7–8 the machine had been fully off for hours and got a shorter, untimed warm-up. #7 was pulled first and was sourer (2/5, 42 s) than #8 (3/5, 35 s): the later shot, on a hotter machine, tasted better despite running faster. Main suspect: not warmed up enough. Palate is unlikely (nothing to eat or drink for hours before). Warm-up for #3–5 is unknown. Hold the recipe fixed and log warm-up minutes with each shot.
 
 Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so grind alone doesn't explain it. On 2026-12-24 the user said #3 definitely channeled.
 
