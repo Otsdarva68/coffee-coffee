@@ -27,6 +27,7 @@
 | 3 | 2026-12-23 (7 d) | 12 | 19 | 40 | 31 | 202 | Wide open | Pretty sour and unpleasant, through the whole cup | 3 | Tiebreaker: repeat at grind 12, same everything; watch the flow. Sour again → 11.5 |
 | 4 | 2026-12-24 (8 d) | 12 | 19 | 40 | 29 | 202 | Wide open | Much better than #3, sweetness restored. A lot of acid and brightness up front, a bit more than wanted. Blonded more on the left side of the basket (seen from the front) | 4 | Bring back WDT, everything else the same |
 | 5 | 2026-12-24 (8 d) | 12 | 19 | 40 | 27 | 202 | Wide open | Sour and gross. Basket flow perfectly uniform (no WDT) | 2 | Grind 12 → 11, keep 40 g |
+| 6 | 2026-12-25 (9 d) | 11 | 19 | 40 | 43 | 202 | Wide open | Much better: a strong wave of chocolate first, then centered berry sweetness | 5 | Repeat at 11 to confirm; if it speeds up and sours, 10.5 |
 
 Shot 3: same settings and same time as #2, yet 3/5 against 5/5, so grind alone doesn't explain it. On 2026-12-24 the user said #3 definitely channeled.
 
@@ -36,4 +37,6 @@ Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
 ## Verdict
 
-In progress. Best shot so far: **19 g → 40 g, grind 12, 202°F, paddle wide open** (#2, 31 s, 5/5): very sweet, berry finish. Not yet repeatable: the same settings gave 3/5 (#3, sour, channeled) 4/5 (#4, bright, one-sided blonding) and 2/5 (#5, sour with uniform flow). Shots at grind 12 are getting faster (31, 31, 29, 27 s), so it now needs a finer grind. The closest yet to the sweet, fruity espresso goal.
+In progress. Current recipe: **19 g → 40 g, grind 11, 202°F, paddle wide open** (#6, 43 s, 5/5): chocolate first, then centered berry sweetness. The closest yet to the sweet, fruity espresso goal.
+
+Grind 12 gave one 5/5 (#2, 31 s), then drifted faster and sour (#3–5, down to 27 s and 2/5). The user puts this down to the beans off-gassing: expect to grind finer as this bag settles.

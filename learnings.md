@@ -22,13 +22,13 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Irving Farm 71 House | A few grams under 40 g: roasty at 39–40 g; grind 12–13 |
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
-  | Red Rooster Old Crow | 19 g → 40 g, grind 12, 31 s (5/5, then 3/5, 4/5 and 2/5 at the same settings as shots sped up to 27 s; going finer); a touch sour on grind 13; still dialing in |
+  | Red Rooster Old Crow | 19 g → 40 g, grind 11, 43 s (5/5). Grind 12 gave one 5/5, then ran faster and sour |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
 - **Salty or sour: fix the grind first, then trim the yield (2026-12-22, Buunni).** At grind 13, raising the yield didn't remove the saltiness; grind 12 did. Dropping from 44 to 40 g at grind 12 then took it from 4/5 to 5/5. Old Crow agrees on the grind (2026-12-23): 13 → 12 at the same 40 g cleared a touch of sourness, 4/5 to 5/5.
 - **Time (from experience before this log):** medium and medium-dark roasts taste best at 28–38 s, often past 35 s. Shots at 25–30 s come out sour unless the roast is very dark.
-- **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind. **First data (Old Crow, grind 12, 19 g → 40 g):** 31, 31, 29, 27 s two shots on day 7, two on day 8, sourest at the end. The direction fits "finer as it ages", but one day and a few seconds is weak evidence: normal shot-to-shot variation, degassing or the machine water change could explain it too.
+- **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind. **First data (Old Crow, grind 12, 19 g → 40 g):** 31, 31, 29, 27 s two shots on day 7, two on day 8, sourest at the end. The direction fits "finer as it ages", but one day and a few seconds is weak evidence: normal shot-to-shot variation, degassing or the machine water change could explain it too. Going to grind 11 (2026-12-25) brought it back to 5/5 at 43 s. The user reads the drift as **off-gassing** (CO2 leaving in the first ~2 weeks), a separate thing from **staling** (oxidation, later); both call for a finer grind.
 
 ### Flow profiling (E61 paddle)
 
@@ -78,7 +78,7 @@ The user chose not to send these yet:
 ## Grinder (DF64)
 
 - **V60:** a two-cup (30 g / 500 g) wants about 3 numbers coarser than a one-cup (15 g / 250 g): 58 vs 55 (before 2026-12-05, El Pergamino).
-- **Espresso: one dial number has no predictable effect on shot time (2026-12-06, from experience).** A single number has swung a shot by as much as 14 s, though channeling may explain part of that. Move one number at a time and judge by taste; jump two only when a shot is far off (e.g. 71 House: 15 → 13 after an undrinkably sour 20 s shot).
+- **Espresso: one dial number has no predictable effect on shot time (2026-12-06, from experience).** A single number has swung a shot by as much as 14 s, though channeling may explain part of that. Move one number at a time and judge by taste; jump two only when a shot is far off (e.g. 71 House: 15 → 13 after an undrinkably sour 20 s shot). Since the prep fix: Old Crow 12 → 11 slowed 27 → 43 s (2026-12-25), Buunni 13 → 12 slowed 35 → 45 s at 44 g, so a full number is still a big step around 11–13.
 - **Open:** how much the DF64 retains.
 
 ## Water
