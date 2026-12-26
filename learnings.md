@@ -53,10 +53,12 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 - **Total time mostly follows the pour schedule; compare time after the last pour instead (2026-12-24, from all logged V60s).** From the start of the last pour to the end of drawdown, brews took about 45–100 s whatever the grind (46–60). So recipes that finish pouring at 1:00 (Parterre, Aviary) end near 2:00–2:15, and Hoffmann's one-cup (last pour 1:50) near 3:15. The "~3:00" target only fits Hoffmann-style schedules; a 2:15 total on a two-pour recipe is not by itself a reason to grind finer.
 - **Finer but faster, with astringency and a sunken bed, points to channeling (likely; 2026-12-24, Aviary #2).** Center-only pours can dig out the middle: that part over-extracts (astringent) while the rest under-extracts (less clear). Finer grinding can make it worse. Fix the pour before the grind: gentle circles, level bed. Log the bed shape after each brew.
 - **Very light roasts can take near-boiling water (2026-12-18, Nomad #2, on Poland Spring).** 210°F didn't turn it harsh, but it didn't cure the thin body either.
+- **Light naturals with five small pours have been the best advent cups so far (2 coffees, 2026-12-26).** Papayo (grind 60, 199°F: 5/5, 4/5) and Alo Dume (grind 58, 199°F, Hoffmann schedule: 4/5, very juicy). A good default for the next light natural.
+- **A stall in the last drips is probably fines collecting in the tip of the paper (Alo Dume #1, 2026-12-26).** It added ~15–20 s, but the cup was still juicy with no astringency reported, so it isn't a problem by itself. Being tested on #2: a later, slower final swirl, for a more level bed with less stirring.
 
 ### Open question: thin cups
 
-Since 2026-12-08, many V60s have come out thin: POMA #1, Tanat #1–2, El Pergamino #3, Nomad #1–2, Parterre #2. The range covered grind 55–60, 198–210°F, ratios 1:13.3–1:16.7. The user means **light body** (flavours present, mouthfeel like water or tea), not weak strength. The setup can do better: Papayo #1 was a 5/5.
+Since 2026-12-08, many V60s have come out thin: POMA #1, Tanat #1–2, El Pergamino #3, Nomad #1–2, Parterre #2. The range covered grind 55–60, 198–210°F, ratios 1:13.3–1:16.7. The user means **light body** (flavours present, mouthfeel like water or tea), not weak strength. The setup can do better: Papayo #1 was a 5/5, and Alo Dume #1 (2026-12-26) was very juicy, both with a 16 g dose, so a small dose alone doesn't make a cup thin.
 
 What we know:
 
