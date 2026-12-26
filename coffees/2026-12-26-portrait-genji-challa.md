@@ -1,0 +1,28 @@
+# Portrait Coffee — Ethiopia Genji Challa
+
+| | |
+|---|---|
+| Roaster | Portrait Coffee (Atlanta, GA) |
+| Origin / region | Ethiopia: Agaro, Jimma Zone, Oromia |
+| Producer / farm | |
+| Variety | Ethiopian landraces |
+| Process | Washed |
+| Altitude | 2100–2280 m |
+| Roast level | Light |
+| Roast date | 2026-12-21 |
+| Bag tasting notes | Cherry, floral, lemon |
+| Bag size | |
+| Opened | 2026-12-26 (date first logged; not opened yet, best rested to ~2026-12-31 or later) |
+| Source | |
+| Roaster's suggested recipe | **Espresso:** 18 g → 40 g (1:2.2), 200°F. **Pour-over:** 23 g / 350 g (1:15.2), medium fine, 200°F (card says 200 °C, taken as a typo); 60 g bloom, +160 g at 0:45 (to 220 g), +130 g (to 350 g, time not given), circular pours; drawdown 3:00 |
+
+## Espresso
+
+**Starting recipe (user's plan, 2026-12-26):** 19 g → 42 g (1:2.2, the roaster's ratio scaled to the 19 g basket), grind 11, **205°F**, paddle wide open, 15 min warm-up. First coffee labelled light roast on the espresso machine in this log, and a direct try at the sweet, fruity light-roast goal. Reasons: very high-grown, washed and lightly roasted, so expect it to be hard to extract. Closest relative is Blueprint Penrose (light-leaning, partly Guji), best at 20 g → 45 g, grind 11.5, 205°F. Expect high acidity; if the first shot is sour, go finer first (11 → 10), then raise the yield (42 → 46 g or more). Log warm-up minutes and days off roast.
+
+| # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
+|---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+
+## Verdict
+
+In progress.
