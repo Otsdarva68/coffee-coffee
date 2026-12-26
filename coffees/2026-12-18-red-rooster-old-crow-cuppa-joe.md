@@ -30,6 +30,9 @@
 | 6 | 2026-12-25 (9 d) | 11 | 19 | 40 | 43 | 202 | Wide open | Much better: a strong wave of chocolate first, then centered berry sweetness | 5 | Repeat at 11 to confirm; if it speeds up and sours, 10.5 |
 | 7 | 2026-12-25 (9 d) | 11 | 19 | 40 | 42 | 202 | Wide open | Quite sour except the first sip, which was nice. Very little sweetness | 2 | Keep the recipe; 15 min timed warm-up, portafilter locked in |
 | 8 | 2026-12-25 (9 d) | 11 | 19 | 40 | 35 | 202 | Wide open | Still sour, less than #7. Very little sweetness | 3 | Same as #7 |
+| 9 | 2026-12-26 (10 d) | 11 | 19 | 39 | 38 | 202 | Wide open | Chocolate in the first sip, then gone. Berry sweetness and acidity throughout, centered and balanced; full body; no harsh sourness | 4 | Same recipe later in the day, after a timed 15 min warm-up |
+
+Shot 9: warm-up 15–20 min (estimated: the machine was already on when the user came downstairs, so they went by the steam boiler reaching temperature). A morning shot, so it doesn't yet separate warm-up from time of day.
 
 **Pattern across #2–8 (2026-12-25):** both 5/5 shots (#2, #6) were the first coffee of the day, after a warm-up the user puts at 10–15 min. #3–5 and #7–8 were later in the day, and all were sour or too bright. For #7–8 the machine had been fully off for hours and got a shorter, untimed warm-up. #7 was pulled first and was sourer (2/5, 42 s) than #8 (3/5, 35 s): the later shot, on a hotter machine, tasted better despite running faster. Main suspect: not warmed up enough. Palate is unlikely (nothing to eat or drink for hours before). Warm-up for #3–5 is unknown. Hold the recipe fixed and log warm-up minutes with each shot.
 
@@ -43,4 +46,4 @@ Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
 In progress. Current recipe: **19 g → 40 g, grind 11, 202°F, paddle wide open** (#6, 43 s, 5/5): chocolate first, then centered berry sweetness. The closest yet to the sweet, fruity espresso goal.
 
-Not yet repeatable: the same recipe gave 2/5 and 3/5 later the same day (#7–8). Grind 12 behaved the same way: 5/5 in the morning (#2), then sour later (#3–5). So the swings may come from warm-up or palate rather than the grind or the beans off-gassing.
+Repeated well after a 15–20 min warm-up (#9, 39 g, 38 s, 4/5). After a shorter warm-up the same recipe gave 2/5 and 3/5 (#7–8). Grind 12 behaved the same way: 5/5 in the morning (#2), then sour later (#3–5). So the swings probably come from warm-up rather than the grind or the beans off-gassing.
