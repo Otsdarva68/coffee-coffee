@@ -14,7 +14,7 @@
 | Bag size | 32 g (2 × 16 g one-cup brews) |
 | Opened | 2026-12-27 (first logged; not yet brewed) |
 | Source | The Roasters Pack (advent calendar), bag 8 (days 15–16) |
-| Roaster's suggested recipe | April ceramic brewer, April paper filter, 12 g / 200 g (1:16.7), medium-coarse (8 on the April hand grinder), 92°C (~198°F). Pours: 100 g at 0:00 and to 200 g at 0:35, each at 10 g/s, 60 g circular then 40 g center. Total drawdown 3:00. Water: 10–20 ppm, with one drop of April Water minerals in the brewing vessel. |
+| Roaster's suggested recipe | April ceramic brewer, April paper filter, 12 g / 200 g (1:16.7), medium-coarse (8 on the April hand grinder), 92°C (~198°F). Pours: 100 g at 0:00 and to 200 g at 0:35, each at 10 g/s, 60 g circular then 40 g center. Total drawdown 3:00. Water: 10–20 ppm, with one drop of April Water minerals in the brewing vessel (magnesium, calcium, potassium and sodium chlorides, no bicarbonate listed; April prefers 30–60 ppm total, so our 1/3-strength Third Wave Water, ~50 ppm, is close). |
 
 ## V60
 
