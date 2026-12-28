@@ -34,7 +34,7 @@ Wording: in espresso, "long" and "short" describe the ratio (a long shot has mor
 
 ### Espresso (medium / medium-dark)
 
-- **First shot of a new coffee: 19 g in → 37–40 g out (~1:2), grind 13** on the DF64, flow control wide open. Best shots since the 2026-12-09 puck prep fix landed at grind 11.5–13; the older 14–15 settings predate it.
+- **First shot of a new coffee: 19 g in → 37–40 g out (~1:2), grind 13** on the DF64, flow control wide open. Best shots since the 2026-12-09 puck prep fix landed at grind 11–15 depending on the coffee (most at 11–13), so be ready to move two numbers after the first shot.
 - Let the first shot decide the direction: roasty or bitter → lower the yield; sour or salty → finer first, then more yield or heat. The best yield varies by coffee (36.5–45 g so far), and the "medium" label doesn't predict it.
 - Brew temperature: **202°F** by default, lower for darker roasts. The Synchronika sets temperature precisely and easily, so I use it as a fine-tuning lever after grind and ratio.
 - Time is a result, not a target; good shots usually take 28–38 s, sometimes longer. On my setup the usual "25–30 s" rule does not hold: shots in that window come out sour unless the roast is very dark, and many coffees pull best past 35 s. Don't steer me back toward 25–30 s; judge by taste.
