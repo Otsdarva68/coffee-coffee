@@ -23,10 +23,12 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
   | Red Rooster Old Crow | 19 g → 40 g, grind 11, 43 s (5/5; 4/5 on repeat), when fully warmed up: see Open questions |
+  | Portrait Genji Challa (light, washed Ethiopia, 2100–2280 m) | Dialing in: choked at grind 11; 58 s and very bitter at 13 (19 g → 38 g, 205°F); going to 15 |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
 - **Salty or sour: fix the grind first, then trim the yield (2026-12-22, Buunni).** At grind 13, raising the yield didn't remove the saltiness; grind 12 did. Dropping from 44 to 40 g at grind 12 then took it from 4/5 to 5/5. Old Crow agrees on the grind (2026-12-23): 13 → 12 at the same 40 g cleared a touch of sourness, 4/5 to 5/5.
+- **Light or high-grown doesn't mean "grind finer" (2026-12-27, Genji Challa).** Expected to run fast and sour, it choked at grind 11 and took 58 s at 13. Penrose (also part Ethiopian) did the opposite: 22 s at 13. Start light single origins at 13–14 and let the first shot decide.
 - **Time (from experience before this log):** medium and medium-dark roasts taste best at 28–38 s, often past 35 s. Shots at 25–30 s come out sour unless the roast is very dark.
 - **Rest beans about 7 days off roast (technique session, 2026-12-21).** Before that, escaping CO2 makes shots erratic: foamy crema, uneven flow, harsh first sips. Later on, the usual rule is to **grind finer as a bag ages**, because older coffee runs faster; in the first week it can go either way. (An earlier espresso-log answer said coarser in the first ~2 weeks; unresolved.) Log days off roast with each shot to see how each coffee drifts at a fixed grind. **First data (Old Crow, grind 12, 19 g → 40 g):** 31, 31, 29, 27 s two shots on day 7, two on day 8, sourest at the end. The direction fits "finer as it ages", but one day and a few seconds is weak evidence: normal shot-to-shot variation, degassing or the machine water change could explain it too. Going to grind 11 (2026-12-25) brought it back to 5/5 at 43 s. The user reads the drift as **off-gassing** (CO2 leaving in the first ~2 weeks), a separate thing from **staling** (oxidation, later); both call for a finer grind. (Weakened the same day: grind 11 was sour again later on; see Open questions.)
 
@@ -37,7 +39,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 - **When to open: once drops show across most of the basket** (or ~5 s after the first drip if one spot keeps leading), over ~3 s. Rao's blooming espresso starts the same way: saturate the whole puck before raising the flow. Opening on the very first drip probably sent most of the flow through the part that was already wet: Nerve Tonic #4 dripped from one spot at ~15 s, then tasted sour and bitter together (3/5).
 - **Grind:** keep the wide-open grind for a coffee's first profiled shot, pulled the same day as a wide-open shot; go finer only if it tastes sour. A soaked puck resists less: Penrose #7 (grind 11.5) ran ~3 g/s, never passed 6 bar and tasted sour.
 - **Watch for** a sudden jump in pressure or flow while opening, which can crack the puck and cause a channel. Learn a profile on a familiar coffee, not a new one.
-- **Next:** wide-open vs profiled on Red Rooster Old Crow, once its recipe settles (Buunni is finished).
+- **Next:** wide-open vs profiled on a coffee with a settled recipe (Buunni and Old Crow are finished).
 
 ### Open questions
 

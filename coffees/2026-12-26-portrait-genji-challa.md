@@ -12,7 +12,7 @@
 | Roast date | 2026-12-21 |
 | Bag tasting notes | Cherry, floral, lemon |
 | Bag size | |
-| Opened | 2026-12-26 (date first logged; not opened yet, best rested to ~2026-12-31 or later) |
+| Opened | 2026-12-26 (date first logged; first shots 2026-12-27) |
 | Source | |
 | Roaster's suggested recipe | **Espresso:** 18 g → 40 g (1:2.2), 200°F. **Pour-over:** 23 g / 350 g (1:15.2), medium fine, 200°F (card says 200 °C, taken as a typo); 60 g bloom, +160 g at 0:45 (to 220 g), +130 g (to 350 g, time not given), circular pours; drawdown 3:00 |
 
@@ -22,6 +22,10 @@
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+| 1 | 2026-12-27 (6 d) | 11 | 19 | – | choked | 205 | Wide open | Not tasted: choked | – | Coarser: 13 |
+| 2 | 2026-12-27 (6 d) | 13 | 19 | 38 | 58 | 205 | Wide open | Extremely bitter | 2 | Grind 13 → 15, stop at ~40 g, keep 205°F |
+
+Shots 1–2: the slow flow was the opposite of what was expected (a fast, sour shot). Ethiopian coffees are often reported to grind with more fines, which clog the puck; that may be why. Warm-up minutes not given.
 
 ## Verdict
 

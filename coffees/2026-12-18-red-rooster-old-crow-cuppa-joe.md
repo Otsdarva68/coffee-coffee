@@ -44,6 +44,8 @@ Shot 1: stopped a bit late (planned 37 g). Temp and profile confirmed.
 
 ## Verdict
 
-In progress. Current recipe: **19 g → 40 g, grind 11, 202°F, paddle wide open** (#6, 43 s, 5/5): chocolate first, then centered berry sweetness. The closest yet to the sweet, fruity espresso goal.
+Bag finished by 2026-12-27. Best recipe: **19 g → 40 g, grind 11, 202°F, paddle wide open** (#6, 43 s, 5/5): chocolate first, then centered berry sweetness. The closest yet to the sweet, fruity espresso goal.
 
 Repeated well after a 15–20 min warm-up (#9, 39 g, 38 s, 4/5). After a shorter warm-up the same recipe gave 2/5 and 3/5 (#7–8). Grind 12 behaved the same way: 5/5 in the morning (#2), then sour later (#3–5). So the swings probably come from warm-up rather than the grind or the beans off-gassing.
+
+If I buy it again: start at grind 11, 19 g → 40 g, 202°F, wide open, with at least 15 min of warm-up. The later-in-the-day warm-up test and the paddle test were never logged on this coffee.
