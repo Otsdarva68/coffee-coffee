@@ -25,11 +25,11 @@
 | 1 | 2026-12-27 (6 d) | 11 | 19 | – | choked | 205 | Wide open | Not tasted: choked | – | Coarser: 13 |
 | 2 | 2026-12-27 (6 d) | 13 | 19 | 38 | 58 | 205 | Wide open | Extremely bitter | 2 | Grind 13 → 15, stop at ~40 g, keep 205°F |
 | 3 | 2026-12-28 (7 d) | 15 | 19 | 40 | 31 | 205 | Wide open | Great cup: rich, full body, lemon notes, plenty of sweetness, no sourness. Some roasty bitterness in the crema | 5 | Keep this recipe |
-| 4 | by 2026-12-30 | 15 | 19 | 39 | 29 | 205 | Wide open | Some acidity peeking through, but still lots of sweetness | 4 | Finer: 14.5 |
-| 5 | by 2026-12-30 | 15 | 19 | 39 | 37 | 205 | Accidental paddle pre-infusion (positions and timing not noted), then open; ran ~3 g/s near the end | Like #4, maybe stronger acidity, but a ton of floral and lemon flavor | 4 | Profiled shots need a finer grind |
-| 6 | by 2026-12-30 | 14.5 | 19 | 39 | 35 | 205 | Wide open | Same as #3: sweet, full, lemon | 5 | Keep 14.5; paddle test: this shot vs a profiled one at 13.5, same day |
+| 4 | 2026-12-29 (8 d) | 15 | 19 | 39 | 29 | 205 | Wide open | Some acidity peeking through, but still lots of sweetness | 4 | Finer: 14.5 |
+| 5 | 2026-12-29 (8 d) | 15 | 19 | 39 | 37 | 205 | Accidental paddle pre-infusion (positions and timing not noted), then open; ran ~3 g/s near the end | Like #4, maybe stronger acidity, but a ton of floral and lemon flavor | 4 | Profiled shots need a finer grind |
+| 6 | 2026-12-30 (9 d) | 14.5 | 19 | 39 | 35 | 205 | Wide open | Same as #3: sweet, full, lemon | 5 | Keep 14.5; paddle test: this shot vs a profiled one at 13.5, same day |
 
-Shots 4–6 were reported together on 2026-12-30 (9 d off roast); exact days not given.
+Shot 4 was a morning shot, #5 that afternoon, #6 the next morning. Warm-up minutes not given.
 
 Shot 3 flow: the bottom of the basket wetted all at once and quickly formed a single cone, pouring at 1–2.5 g/s.
 
