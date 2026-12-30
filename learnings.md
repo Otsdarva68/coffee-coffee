@@ -23,7 +23,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Anodyne Nerve Tonic | 19 g → 36.5 g, grind 13 |
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
   | Red Rooster Old Crow | 19 g → 40 g, grind 11, 43 s (5/5; 4/5 on repeat), when fully warmed up: see Open questions |
-  | Portrait Genji Challa (medium, washed Ethiopia, 2100–2280 m) | 19 g → 40 g, grind 15, 205°F, 31 s (5/5); choked at 11, 58 s and very bitter at 13 |
+  | Portrait Genji Challa (medium, washed Ethiopia, 2100–2280 m) | 19 g → 39–40 g, grind 14.5–15, 205°F, 31–35 s (5/5 twice); choked at 11, 58 s and very bitter at 13 |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
@@ -41,8 +41,9 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 - **Paddle map (2026-12-17, water only, no portafilter).** Seen as a clock face, closing clockwise: 2 o'clock (+30°) = wide open; 4:30 (−45°) ≈ 4 g/s; 6 o'clock (−90°) ≈ 3 g/s; 10 o'clock = closed. Log profiles with these angles.
 - **When to open: once drops show across most of the basket** (or ~5 s after the first drip if one spot keeps leading), over ~3 s. Rao's blooming espresso starts the same way: saturate the whole puck before raising the flow. Opening on the very first drip probably sent most of the flow through the part that was already wet: Nerve Tonic #4 dripped from one spot at ~15 s, then tasted sour and bitter together (3/5).
 - **Grind:** keep the wide-open grind for a coffee's first profiled shot, pulled the same day as a wide-open shot; go finer only if it tastes sour. A soaked puck resists less: Penrose #7 (grind 11.5) ran ~3 g/s, never passed 6 bar and tasted sour.
+- **Pre-infusion at the same grind: more aroma, more acidity (by 2026-12-30, Genji Challa #4 vs #5).** Same grind (15), dose, yield and temperature; the accidental pre-infused shot had much stronger floral and lemon flavor, perhaps more acidity, and ran ~3 g/s near the end. Both 4/5. One pair, and the profile wasn't planned, but it's the first profiled shot to hold its own against wide open. Next: go finer for the profiled shot.
 - **Watch for** a sudden jump in pressure or flow while opening, which can crack the puck and cause a channel. Learn a profile on a familiar coffee, not a new one.
-- **Next:** wide-open vs profiled on a coffee with a settled recipe (Buunni and Old Crow are finished).
+- **Next:** Genji Challa, same day: wide open at 14.5 vs profiled at 13.5.
 
 ### Open questions
 
