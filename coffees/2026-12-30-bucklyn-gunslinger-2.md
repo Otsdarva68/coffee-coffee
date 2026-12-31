@@ -29,6 +29,7 @@ Planned brew #1 (for the user's mom, who dislikes tea-like coffee; aim: full, ch
 
 | # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+| 1 | 2026-12-31 | 58 | 20 | 300 | 199 | Planned one-mug recipe (assumed followed, including full-strength Third Wave Water). Brewed for the user's mom. | 2:30 | Sour and thin. Mom drank very little: "not as good as Starbucks". | 2 | Grind 58 → 52, all else the same |
 
 ## Verdict
 
