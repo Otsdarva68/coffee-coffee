@@ -18,7 +18,7 @@
 
 ## Espresso
 
-**Starting recipe (proposed 2026-12-30, for ~2027-01-04):** 19 g → 37 g, grind 14, **200°F**, paddle wide open, 15+ min warm-up. First medium-dark roast in this log. Darker roasts give up their flavor more easily, so this sits slightly on the gentle side of the house default (grind 13, 202°F): coarser, cooler, and at the low end of the yield. The Latin American medium blends (71 House, Nerve Tonic) turned roasty near 40 g, which also points to 37 g. Let the first shot decide: sour → 13; harsh or roasty → 34–35 g.
+**Starting recipe (proposed 2026-12-30, for ~2027-01-04):** 19 g → **33 g** (lowered from 37 g on 2026-12-31 after Gunslinger 2.0, a similar blend, was best at 30 g), grind 14, **200°F**, paddle wide open, 15+ min warm-up. First medium-dark roast in this log. Darker roasts give up their flavor more easily, so this sits slightly on the gentle side of the house default (grind 13, 202°F): coarser, cooler, and a lower yield. The Latin American medium blends (71 House, Nerve Tonic) turned roasty near 40 g, which also points to a lower yield. Let the first shot decide: sour → 13; harsh, roasty or thin → 30 g; too intense or heavy → 36 g.
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|

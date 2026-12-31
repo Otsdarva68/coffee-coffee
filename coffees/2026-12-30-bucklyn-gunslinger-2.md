@@ -22,6 +22,10 @@
 
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
+| 1 | 2026-12-31 (10 d) | 14 | 19 | 36.5 | 31 | 202 | Wide open | Bold, chocolatey, but a bit bitter and thin | 4 | Yield 36.5 → 30 g, same grind |
+| 2 | 2026-12-31 (10 d) | 14 | 19 | 30 | 29 | 202 | Wide open | Warm, chocolatey, comforting. Rich, with a full body | 5 | Keep; try the 36.5–40 g version in milk |
+
+Shots 1–2: date, temperature and profile assumed. Warm-up minutes not given.
 
 ## V60
 
@@ -33,4 +37,4 @@ Planned brew #1 (for the user's mom, who dislikes tea-like coffee; aim: full, ch
 
 ## Verdict
 
-In progress.
+In progress. Best straight espresso: **19 g → 30 g (1:1.6), grind 14, 202°F, paddle wide open** (#2, 29 s, 5/5). The user expects the higher yield (36.5 g, bolder, a bit bitter and thin on its own) to suit milk drinks; not tried yet.
