@@ -23,6 +23,13 @@
 | # | Date | Grind | Dose (g) | Yield (g) | Time (s) | Temp (°F) | Profile | Taste | Rating (1–5) | Next change |
 |---|------|------:|---------:|----------:|---------:|----------:|---------|-------|:------------:|-------------|
 
+## V60
+
+Planned brew #1 (for the user's mom, who dislikes tea-like coffee; aim: full, chocolatey, low acidity): 20 g / 300 g (1:15), grind **58**, **199°F**, full-strength Third Wave Water (light roast profile), grinder cleared. Bloom 60 g at 0:00 + gentle swirl; to 120 g at 0:45, 180 g at 1:10, 240 g at 1:30, 300 g at 1:50; gentle swirl at 2:00. Expect drawdown around 3:00–3:30; lift the paper if it stalls. Two cups: 30 g / 450 g, grind 60, same times, 90 g per pour. First medium-dark coffee on the V60, so a best guess: stronger ratio for body, cooler than the 203°F default because darker roasts extract easily and turn bitter.
+
+| # | Date | Grind | Dose (g) | Water (g) | Temp (°F) | Recipe | Drawdown | Taste | Rating (1–5) | Next change |
+|---|------|------:|---------:|----------:|----------:|--------|---------:|-------|:------------:|-------------|
+
 ## Verdict
 
 In progress.
