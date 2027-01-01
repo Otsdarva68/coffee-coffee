@@ -73,7 +73,7 @@ Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and
 - `templates/` — `coffee.md` (starting point for a new coffee file) and `coffee-intake.md` (the form I paste into chat for a new bag, with a link to the web version).
 - `learnings.md` — what holds across coffees: patterns about my grinder, machine, water and palate. The most valuable file here: **read it before giving advice.**
 - `projects/` — one file per experiment, `projects/<name>.md`: goal, plan, results, conclusion. Created when the first project starts.
-- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session) or bean-buying research (master session). Pending tests are listed in `technique-open-threads.md`.
+- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session) bean-buying research (master session) or gear research (equipment session). Pending tests are listed in `technique-open-threads.md`.
 - `CLAUDE.md` — this file: who I am, my gear, defaults, and how to work.
 
 ## Sessions
@@ -86,6 +86,7 @@ I split coffee work across several Claude sessions. They can't see each other's 
 | **Espresso log** | Day-to-day shots: log, diagnose, suggest the next change. |
 | **Pour-over log** | Day-to-day V60 brews, including The Roasters Pack. |
 | **Technique & troubleshooting** | Anything not tied to one coffee or one method: the DF64 (step size, fines, alignment), water, tasting and telling flavors apart, extraction theory, Rao and Hoffmann deep dives, machine and grinder care. |
+| **Equipment** | What to own: comparing, buying and upgrading gear (grinders, burrs, baskets, drippers, kettles, accessories), whether a purchase would fix a problem better than technique would, and keeping the Gear table current. Research and decisions go in `notes/equipment.md`. Using and maintaining gear I already own stays in technique. |
 | **Project: \<name\>** | One time-boxed experiment each (e.g. light-roast espresso). Works from `projects/<name>.md`; ends with a write-up and its conclusions added to `learnings.md`. |
 
 - **Stay in your lane.** If a question belongs to another session, still help, and say where the follow-up belongs. For example, a sour shot belongs in the espresso log; "my shots *and* pour-overs both taste thin lately" belongs in technique.
