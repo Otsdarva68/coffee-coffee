@@ -9,7 +9,7 @@
 **Options, cheapest first:**
 
 1. Brush the chute and probes every several days, unplugged, soft dry non-metal brush. [Turin](https://www.turingrinders.com/blogs/news/troubleshooting-guide-for-the-turin-df54-df64-gen-2-and-df83-gen-2) recommends it; [Espresso Outlet](https://espressooutlet.com/blogs/news/does-the-df64-gen-2-have-an-anti-static-feature-and-how-effective-is-it-in-reducing-mess-during-grinding) warns against bending the probes.
-2. RDT: 1-2 misted drops per 18-20 g (Turin). In an EK43 test, 10 uL/g made espresso take nearly 50% longer ([SCA](https://sca.coffee/sca-news/25/issue-21/its-electric-understanding-and-reducingstatic-electricity-during-grinding-nf9hj)), so the grind may need to go coarser. Try on a settled coffee.
+2. RDT (**ruled out by the user**): 1-2 misted drops per 18-20 g (Turin). In an EK43 test, 10 uL/g made espresso take nearly 50% longer ([SCA](https://sca.coffee/sca-news/25/issue-21/its-electric-understanding-and-reducingstatic-electricity-during-grinding-nf9hj)), so the grind may need to go coarser. Try on a settled coffee.
 3. Declumper: clean it; replace if deformed (Turin calls it a wear part).
 4. Taller or closer-fitting 58 mm funnel; DF64-specific ones are sold and 3D-printable. Fit not verified.
 5. Printed chutes exist (one without electrodes, one redesigned chute and declumper). Listings seen in search only, pages not readable; results unverified.
@@ -26,4 +26,6 @@
 
 Alternative: an adjustable-height 3D-printed holder; listings seen in search only, fit by DF64 version not checked.
 
-**Decision:** none yet; waiting on the gap measurement and DF64 version.
+**Decision (2027-01-01):** ordered the Nepo funnel (cheaper, US) for the user's DF64 **Gen 2**. Plus brushing the chute and probes every several days. When it arrives: check that it clears the lowered probes on the fork, and whether it stays put (Nepo says friction fit, no magnets). Then add it to the Gear table in CLAUDE.md.
+
+**No RDT:** the user categorically refuses it. Don't suggest it again. A low-static grinder is a someday upgrade, not now.
