@@ -14,4 +14,16 @@
 4. Taller or closer-fitting 58 mm funnel; DF64-specific ones are sold and 3D-printable. Fit not verified.
 5. Printed chutes exist (one without electrodes, one redesigned chute and declumper). Listings seen in search only, pages not readable; results unverified.
 
-**Decision:** none yet.
+**Follow-up, 2027-01-01:** the spray is fine dust going over the ring. The user's ring doesn't fit under the spout with the portafilter on the fork, so they hold both by hand *below* the fork: a long open drop, likely the main cause of the mess. Static makes it worse.
+
+**Fix to aim for:** a ring low enough to use on the fork, close to the spout. Measure first: basket rim to the lowest point above it (the probe tips, if they hang lowest), portafilter on the fork.
+
+| Ring | Height | Notes |
+|---|---|---|
+| [Feinhild wooden DF64 funnel](https://feinhild.de/en/products/df64-wooden-dosing-funnel-58-mm) | not listed | EUR 34, magnetic. Seller says it fits the DF64 Gen 2 holder with the portafilter in place. Only fit claim found. Wood keeps metal away from the probes |
+| [Nepo wooden DF64 funnel](https://nepocoffee.com/products/df64funnel) | not listed | $32, not magnetic; fork fit not stated |
+| [Normcore V2, short](https://thecoffeeguy.store/products/normcore-58mm-magnetic-dosing-ring-v2) | 18 mm | Magnetic; fork fit not stated |
+
+Alternative: an adjustable-height 3D-printed holder; listings seen in search only, fit by DF64 version not checked.
+
+**Decision:** none yet; waiting on the gap measurement and DF64 version.
