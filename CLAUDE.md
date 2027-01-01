@@ -73,7 +73,7 @@ Each advent bag makes either two one-cup brews of 15–16 g (a first attempt and
 - `templates/` — `coffee.md` (starting point for a new coffee file) and `coffee-intake.md` (the form I paste into chat for a new bag, with a link to the web version).
 - `learnings.md` — what holds across coffees: patterns about my grinder, machine, water and palate. The most valuable file here: **read it before giving advice.**
 - `projects/` — one file per experiment, `projects/<name>.md`: goal, plan, results, conclusion. Created when the first project starts.
-- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session) bean-buying research (master session) or gear research (equipment session). Pending tests are listed in `technique-open-threads.md`.
+- `notes/` — reference notes worth keeping, e.g. how a Rao method works (technique session), bean-buying research (master session) or gear research (equipment session). Pending tests are listed in `technique-open-threads.md`.
 - `CLAUDE.md` — this file: who I am, my gear, defaults, and how to work.
 
 ## Sessions
