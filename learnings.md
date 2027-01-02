@@ -24,7 +24,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
   | Buunni Signature | 19 g → 40 g, grind 12 (5/5); salty at 39–44 g on grind 13, a touch roasty at 44 g on grind 12 |
   | Red Rooster Old Crow | 19 g → 40 g, grind 11, 43 s (5/5; 4/5 on repeat), when fully warmed up: see Open questions |
   | Portrait Genji Challa (medium, washed Ethiopia, 2100–2280 m) | 19 g → 39–40 g, grind 14.5–15, 205°F, 31–35 s (5/5 twice); choked at 11, 58 s and very bitter at 13 |
-  | Bucklyn Gunslinger 2.0 (medium to medium-dark; Colombia, Brazil, Sumatra) | 19 g → 30 g, grind 14, 29 s (5/5); a bit bitter and thin at 36.5 g |
+  | Bucklyn Gunslinger 2.0 (medium to medium-dark; Colombia, Brazil, Sumatra) | 19 g → 30 g, grind 14, 29 s (5/5; a repeat ran 40 s and was too bitter, 3/5); a bit bitter and thin at 36.5 g |
   | Blueprint Penrose (light-leaning: high-elevation Guji + Atitlán) | 20 g → 45 g, grind 11.5, 205°F |
 
   For milk drinks, 40 g has worked (Nerve Tonic cortado, Buunni).
@@ -51,7 +51,7 @@ Patterns that hold across coffees, each with the date and the coffees that suppo
 
 - **Same recipe, great in the morning, sour later (2026-12-25, Old Crow #2–8): probably too short a warm-up.** Both 5/5s were the first coffee of the day, after ~10–15 min of warm-up; the five later shots were all sour or too bright (2–4/5), at grind 12 and at 11. On 12-25 the two sour shots followed a shorter, untimed warm-up from fully off, and the second was less sour than the first (3/5 vs 2/5) although it ran 7 s faster, which fits a machine still heating up. The Synchronika II's group is actively heated (sellers quote 6.5 min to brew-ready, one says 9–10 min for the whole machine), so the 45 min advised for a classic E61 doesn't apply; the portafilter still has to heat up through the group. (The user keeps it locked in the group except overnight, so a portafilter left out isn't the cause of the later sour shots.) #9 (2026-12-26, morning, 15–20 min warm-up) was 4/5 with no harsh sourness: consistent, but again a morning shot. Still to test: a later-in-the-day shot after a timed 15 min with the portafilter locked in. Log warm-up minutes with each shot. This also weakens the grind and off-gassing readings from these shots.
 - **Harsh, salty or bitter crema (2026-12-21, Penrose, Buunni; on Old Crow #2, 2026-12-23, the first sip with crema was also the weak spot of a 5/5 shot)** spoils the first sips even on good shots, and stirring doesn't stick. Crema skim test (Hoffmann): taste the crema and the coffee separately. If only the crema is off, it's a trait of these blends: skim it or stir just before drinking. If the coffee is harsh too, it's the extraction (espresso log).
-- **Unexplained slow shot (2026-12-12, Nerve Tonic #3):** 33 g in 51 s against #2's 36.5 g in 33 s, same settings and prep, even flow. Suspects if it recurs: the dose actually reaching the basket (retention, popcorning), the dial slipping, bean age. Cheap check: weigh the grounds in the basket.
+- **Unexplained slow shots (Nerve Tonic #3, 2026-12-12; again on Gunslinger #3, by 2027-01-01: 29 → 40 s at the same settings, 5/5 → 3/5, bitter).** Nerve Tonic: 33 g in 51 s against #2's 36.5 g in 33 s, same settings and prep, even flow. Suspects if it recurs: the dose actually reaching the basket (retention, popcorning), the dial slipping or not returning to the same spot after a V60 grind, bean age. Cheap check: weigh the grounds in the basket.
 
 ## V60
 

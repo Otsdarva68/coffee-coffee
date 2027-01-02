@@ -28,8 +28,9 @@
 | 4 | 2026-12-29 (8 d) | 15 | 19 | 39 | 29 | 205 | Wide open | Some acidity peeking through, but still lots of sweetness | 4 | Finer: 14.5 |
 | 5 | 2026-12-29 (8 d) | 15 | 19 | 39 | 37 | 205 | Accidental paddle pre-infusion (positions and timing not noted), then open; ran ~3 g/s near the end | Like #4, maybe stronger acidity, but a ton of floral and lemon flavor | 4 | Profiled shots need a finer grind |
 | 6 | 2026-12-30 (9 d) | 14.5 | 19 | 39 | 35 | 205 | Wide open | Same as #3: sweet, full, lemon | 5 | Keep 14.5; paddle test: this shot vs a profiled one at 13.5, same day |
+| 7 | by 2027-01-01 | 14.5 | 19 | 40 | 31 | 205 | Wide open | Roasty, but chock-full of lemon | 4 | Temperature 205 → 202°F, all else the same |
 
-Shot 4 was a morning shot, #5 that afternoon, #6 the next morning. Warm-up minutes not given.
+Shot 4 was a morning shot, #5 that afternoon, #6 the next morning. Warm-up minutes not given. Shot 7: reported 2027-01-01, exact day not given; temperature and profile assumed.
 
 Shot 3 flow: the bottom of the basket wetted all at once and quickly formed a single cone, pouring at 1–2.5 g/s.
 
