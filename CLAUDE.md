@@ -23,7 +23,7 @@ This repo is my coffee notebook. Claude's job here: log my brews, help me dial i
 | Puck prep | Grind straight into the portafilter with a dosing ring on (since 2026-12-09: the dosing-cup flip caused one-sided channeling, see learnings.md); no WDT (dropped 2026-12-09: the grounds land clump-free and the puck extracts evenly without it); tap on the mat; Normcore spring tamper (lightest spring). Bottomless portafilter. No puck screen, leveler or RDT so far. |
 | Scales | Two Timemore Black Mirrors: the large one for weighing beans and pour-over, the small one on the drip tray to weigh espresso output |
 | Kettle | Fellow Stagg EKG Pro (temperature-controlled) |
-| Pour-over | Ceramic Hario V60 02, with the Hario paper filters that came with it |
+| Pour-over | Ceramic Hario V60 02, with the Hario paper filters that came with it (unbleached; rinse with ~200 g of hot water) |
 | Water | **Kettle / V60:** Third Wave Water, light-roast profile, mixed into distilled water (default since 2026-12-21: brighter, clearer cups than Poland Spring in a same-day test). **Synchronika:** Third Wave Water, espresso machine profile (reservoir switched 2026-12-22; the boilers change over gradually). Poland Spring before that. |
 
 Units: grams, seconds, °F. Write ratios as 1:x.

@@ -18,7 +18,7 @@
 
 ## V60
 
-**Status (2027-01-01): brew #1 logged (3/5). Next: brew #2, the last of the bag:** same recipe at **203°F** (196 → 203). Water = 15.9 × whatever is left, in five equal pours. Smell and sip the paper rinse water first; rinse again if it is papery.
+**Status (2027-01-01): brew #1 logged (3/5). Next: brew #2, the last of the bag:** same recipe at **203°F** (196 → 203). Water = 15.9 × whatever is left, in five equal pours. Paper rinsed with 200 mL (more than for #1); rinse water tasted clean.
 
 Planned brew #1: the roaster's recipe. 16 g / 255 g (1:15.9), grind **60**, **196°F**, grinder cleared. Water: 2 parts Third Wave Water (light roast profile) to 3 parts distilled (~60 ppm). Pour 51 g every 30 s: to 51 g at 0:00 + gentle swirl, 102 g at 0:30, 153 g at 1:00, 204 g at 1:30, 255 g at 2:00; no final swirl. About 10 s per pour (~5 g/s), low spout, gentle circles ~1 cm inside the edge. Expect drawdown around 2:45–3:00. If it stalls, lift the paper briefly. Rate after 5–10 min. Based on: Axil Papayo (Colombian light natural, 16 g / 250 g, five 50 g pours every 30 s, grind 60, 199°F: 5/5 and 4/5), April El Socorro (finer and hotter than the card: bland, slightly bitter, 3/5 twice).
 
